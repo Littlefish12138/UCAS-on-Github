@@ -2,14 +2,13 @@
 
 涉及校内除教务系统外其他软件/网站的项目。
 
-> 共 80 个仓库 · 信息最后更新：2026-09-09
+> 共 81 个仓库 · 信息最后更新：2026-09-16
 
 ## 校园网/网络服务
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
-| [ChiamZhang/SRun-Network-Auto-Login](https://github.com/ChiamZhang/SRun-Network-Auto-Login) | 2026-03-30 11:42 | 2026-09-02 16:37 | Shell | Shell | 命令行脚本/工具+Windows桌面应用（Tkinter） | SRun-Network-Auto-Login 是一套面向深澜SRun 网关的命令行小工具，用来在终端里完成深澜（SRun）门户认证，适合不想每次手动打开浏览器、或需要开机/定时自动保活的场景。项目不依赖图形界面。目前已经支持北航 北理工 国科大 |
-| [shezchen/UCAS_CloudApi](https://github.com/shezchen/UCAS_CloudApi) | 2026-07-20 17:52 | 2026-08-13 20:55 | — | — | Web应用（Go） | AxonHub - All-in-one AI Development Platform；Use any SDK. Access any model. Zero code changes. |
+| [ChiamZhang/SRun-Network-Auto-Login](https://github.com/ChiamZhang/SRun-Network-Auto-Login) | 2026-03-30 11:42 | 2026-09-03 13:25 | Shell | Shell | 命令行脚本/工具+Windows桌面应用（Tkinter） | SRun-Network-Auto-Login 是一套面向深澜SRun 网关的命令行小工具，用来在终端里完成深澜（SRun）门户认证，适合不想每次手动打开浏览器、或需要开机/定时自动保活的场景。项目不依赖图形界面。目前已经支持北航 北理工 国科大 |
 | [AofPS01/ucas-net-keeper](https://github.com/AofPS01/ucas-net-keeper) | 2026-06-20 05:01 | 2026-07-18 19:49 | Python | Python, Shell | 命令行脚本/工具 | A tool to keep network connecting in UCAS. |
 | [Auroraee/ucas-auto-login](https://github.com/Auroraee/ucas-auto-login) | 2026-05-10 20:32 | 2026-06-16 11:54 | Python | Python | 命令行脚本/工具 | 国科大校园网自动登录 & 智能监控工具 (UCAS Srun portal auto-login) |
 | [chensuhandsome/UCAS-Portal-Auto-Signin](https://github.com/chensuhandsome/UCAS-Portal-Auto-Signin) | 2026-04-30 04:03 | 2026-04-30 04:04 | PowerShell | PowerShell | PowerShell脚本 | This is a PowerShell script set for UCAS/SRun campus portal auto login. |
@@ -59,7 +58,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
-| [eveylyh/UCAS](https://github.com/eveylyh/UCAS) | 2023-07-26 18:42 | 2023-07-27 00:08 | Python | Python | Windows桌面应用（Tkinter）+Selenium自动化 | UCAS-文献自动下载sep UCAS-sep文献自动下载 2023.7.26: 该代码用于国科大学生使用sep账号/密码自动访问文献下载库的文献并下载，目前实现的库有 86: "ACS", 100: "Elsevier-SD", 64: "SpringerLink全文电子期刊", 3: "ACM Digital Library全文数据库 国际 ", 51: "RSC（英国皇家化学学会）电子期刊及数据库 国际 ", 38: "IEEE/ |
+| [eveylyh/UCAS](https://github.com/eveylyh/UCAS) | 2023-07-26 18:42 | 2023-07-27 00:08 | Python | Python | Windows桌面应用（Tkinter）+Selenium自动化 | UCAS 文献自动下载 python 脚本。支持 ACS 、Elsevier-SD、SpringerLink全文电子期刊、ACM Digital Library全文数据库(国际)等。 |
 | [learningzjp/SEP-based-WOS-crawler](https://github.com/learningzjp/SEP-based-WOS-crawler) | 2022-04-13 15:42 | 2022-04-13 16:05 | Python | Python | Selenium自动化 | A crawler based on selenium is designed to get information of article on WOS by SEP education |
 
 ## 校园活动/志愿服务
@@ -86,6 +85,7 @@
 | [Luo2017/UCASGathering](https://github.com/Luo2017/UCASGathering) | 2021-03-18 19:48 | 2021-03-18 19:52 | — | — | Web应用（Ruby on Rails） | 果壳小聚（UCASGathering）；本项目是一个基于Ruby on Rails的手机端web项目，目的是为国科大在校学生提供一个认识他人、组队聚会的平台， |
 | [bufuchangfeng/weucas-ui](https://github.com/bufuchangfeng/weucas-ui) | 2019-11-11 15:26 | 2021-01-05 17:07 | — | — | 移动端App（QQ小程序） | 果壳儿前端（中国科学院大学校园生活QQ小程序） |
 | [gaomali/UCASer-sharing](https://github.com/gaomali/UCASer-sharing) | 2019-01-23 22:04 | 2019-01-24 21:53 | — | — | Web应用（Ruby on Rails） | The master of the UCAS sharing. |
+| [SoftwareEngineering001/evaluation-of-community](https://github.com/SoftwareEngineering001/evaluation-of-community) | 2018-11-11 20:15 | 2019-01-23 23:50 | JavaScript | JavaScript, JavaScript/TypeScript, Java, CSS, Ruby | Web应用（Rails） | 国科大评课社区的宗旨是解决同学们选课过程中，对课程了解缺乏的问题，提供一个同学们交流课程体会，相互学习共同进步的平台。在社区里，您可以对课程进行评价、与同学们交流课程体会与心得、发布自己的学习经验和考试总结。目前处于开发初期，更多的功能尽情期待...... 项目团队 谭伟 Tovi 、董昕州 Kikod 、全威 LegendQW 、翟诗岚 shilan1996 、刘晴 gwyneth6767 |
 | [wakafa1/Schelper](https://github.com/wakafa1/Schelper) | 2017-06-17 20:56 | 2018-12-28 23:22 | — | — | 移动端App（Android） | Schelp (UCAS School Helper) |
 | [EasyExchange/EE-miniapp](https://github.com/EasyExchange/EE-miniapp) | 2017-12-27 14:17 | 2018-02-06 21:59 | — | — | 移动端App（微信小程序） | EasyExchange wx miniapp |
 | [ucaslk1234/Home_UCAS](https://github.com/ucaslk1234/Home_UCAS) | 2018-01-08 13:47 | 2018-01-27 15:13 | — | — | Web应用（Ruby on Rails） | sharing information，makefriends |
@@ -133,3 +133,9 @@
 |---|---|---|---|---|---|---|
 | [Chasing1020/UCAS-Badminton](https://github.com/Chasing1020/UCAS-Badminton) | 2024-04-10 22:26 | 2024-05-07 23:23 | Python | Python | 命令行脚本/工具 | A tool for automatically booking badminton courts of Yanqi Lake Campus of the UCAS \| 国科大雁栖湖校区羽毛球馆网上自动预约工具 |
 | [AlonzoLAU/PCRA](https://github.com/AlonzoLAU/PCRA) | 2022-03-27 13:07 | 2022-04-27 13:13 | Python | Python | 命令行脚本/工具 | Program of Court Reservation of University of Chinese Academy of Sciences PCRA；中国科学院大学 雁栖湖校区 运动场地预约程序 |
+
+## 果壳云中转
+
+| 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
+|---|---|---|---|---|---|---|
+| [shezchen/UCAS_CloudApi](https://github.com/shezchen/UCAS_CloudApi) | 2026-07-20 17:52 | 2026-08-13 20:55 | — | — | Web应用（Go） | 【果壳云中转仓库】AxonHub - All-in-one AI Development Platform；Use any SDK. Access any model. Zero code changes. |
