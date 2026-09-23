@@ -2,7 +2,7 @@
 
 涉及学校教务系统的辅助工具。
 
-> 共 196 个仓库 · 信息最后更新：2026-09-16
+> 共 203 个仓库 · 信息最后更新：2026-09-23
 
 ## 教务系统优化/统一入口
 
@@ -39,10 +39,12 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [raine-w/HIAS-lessons](https://github.com/raine-w/HIAS-lessons) | 2026-09-03 22:42 | 2026-09-23 17:06 | HTML | — | 纯HTML | 中国科学院大学杭州高等研究院 2026–2027 学年 秋季选课浏览与模拟工具。浏览器直接打开即可使用。 |
 | [MegaSuite/sep2ics](https://github.com/MegaSuite/sep2ics) | 2026-09-10 12:52 | 2026-09-14 14:14 | Python | — | 命令行脚本/工具 | 将国科大sep系统课表导出为 iCalendar |
 | [rivenmu/Class-Schedule-for-MBA](https://github.com/rivenmu/Class-Schedule-for-MBA) | 2026-09-01 22:31 | 2026-09-10 20:51 | HTML | HTML, Python, Shell, HTML/CSS, JavaScript | Web应用（Express） | Class Schedule for MBA 2026 Batch at University of Chinese Academy of Sciences |
 | [fnb666888/course-timetable-downloader](https://github.com/fnb666888/course-timetable-downloader) | 2026-09-10 20:35 | 2026-09-10 20:49 | JavaScript | — | 用户脚本（油猴） | 国科大 MOOC 课表一键导出（Tampermonkey 油猴脚本），支持 ICS / CSV / JSON 三格式导出，可导出自己或他人的课表分享链接。 |
 | [JiuYe3537572122/Schedule-For-UCAS](https://github.com/JiuYe3537572122/Schedule-For-UCAS) | 2026-09-10 15:22 | 2026-09-10 20:35 | Dart | — | 移动端App（Flutter） | 一款为国科大学子设计的课表 App |
+| [AprLsity/UCAS-Timetable](https://github.com/AprLsity/UCAS-Timetable) | 2026-09-09 23:45 | 2026-09-09 23:57 | Java | — | 移动端App（Android原生，Java） | A light Android app for UCAS. |
 | [WindFromKadath/UCAS-Course-Selector](https://github.com/WindFromKadath/UCAS-Course-Selector) | 2026-09-09 14:28 | 2026-09-09 15:52 | Python | — | 跨平台桌面应用（PySide6） | 基于 PySide6 的中国科学院大学研究生选课模拟器，支持课表导入、多维筛选、周视图排课、冲突检测与多格式导出。 |
 | [AaronChou313/UCAS-lessons](https://github.com/AaronChou313/UCAS-lessons) | 2026-09-01 23:22 | 2026-09-07 15:22 | HTML | HTML, Python, Shell, HTML/CSS | 纯HTML | 中国科学院大学 2026–2027 学年选课浏览与模拟工具。单个 HTML 文件，无需安装、无需联网，浏览器直接打开即可使用。 |
 | [ProerLoneW/ucas-schedule-wakeup](https://github.com/ProerLoneW/ucas-schedule-wakeup) | 2026-09-06 00:17 | 2026-09-06 14:49 | HTML | Python, Skill | Python, Skill | 将课表导出为 wakeup 课程表可识别的表格格式。包含供Agent使用的 Skill 和 Python 脚本。 |
@@ -79,6 +81,8 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [WXRIW/UCAS-Sign-In](https://github.com/WXRIW/UCAS-Sign-In) | 2026-09-16 16:46 | 2026-09-23 13:31 | Swift | — | 移动端App（Swift+C#） | UCAS 果壳签到 app，为国科大轻新课堂打造的多平台原生客户端，支持课表查询、课程签到、动态二维码生成和课程提醒。 |
+| [Dainty-cyber/UCAS-Course-main-plus](https://github.com/Dainty-cyber/UCAS-Course-main-plus) | 2026-09-22 14:19 | 2026-09-22 15:43 | TypeScript | — | Web应用（Next.js） | 果壳签到 |
 | [zhan-nine/UCAS-Sign-in](https://github.com/zhan-nine/UCAS-Sign-in) | 2026-09-15 23:47 | 2026-09-15 23:47 | Kotlin | — | 移动端App（Android原生，Kotlin） | 面向国科大轻新课堂 / iClass 的 Android 客户端：当天课程查询、一键签到、二维码时间轴同步、HyperOS 桌面/负一屏小部件。 |
 | [SparkBubble/ucas-course-sign-in-local](https://github.com/SparkBubble/ucas-course-sign-in-local) | 2026-09-14 18:33 | 2026-09-14 19:11 | Python | — | 跨平台桌面应用（Python/PyInstaller本地打包） | UCAS 课程查询与签到二维码生成本地工具 |
 | [lccipher/UCAS-Course-Sign-in](https://github.com/lccipher/UCAS-Course-Sign-in) | 2026-03-25 22:57 | 2026-06-10 13:08 | TypeScript | TypeScript, JavaScript/TypeScript, Shell, HTML/CSS, CSS, JavaScript | Web应用（Next.js） | UCAS \| 国科大 \| 果壳 \| 课程查询与签到二维码生成工具 |
@@ -90,6 +94,8 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [ninewilli/ucas-mooc-aq](https://github.com/ninewilli/ucas-mooc-aq) | 2026-09-18 00:18 | 2026-09-23 12:25 | Python | — | 跨平台桌面应用（Python+Tkinter+Selenium） | 国科大慕课自动学习工具：按目录自动看视频、读PPT、填章节测验并跳过已完成内容，附打包版可直接运行 |
+| [ninewilli/UCAS-MOOC-ANSWER](https://github.com/ninewilli/UCAS-MOOC-ANSWER) | 2026-09-16 17:47 | 2026-09-17 18:15 | Python | — | 命令行脚本/工具 | 国科大慕课答案填充器：读取本地答案表自动填写测验的单选/多选/判断/文本题并保存 |
 | [wendychan03/ucas-mooc-helper](https://github.com/wendychan03/ucas-mooc-helper) | 2026-05-31 00:40 | 2026-05-31 00:43 | JavaScript | JavaScript, Python, JavaScript/TypeScript, Go, Java, HTML/CSS | 命令行脚本/工具 | 前言 本项目可自动完成国科大硕士学位英语（慕课学习）课程中的视频任务点和 PDF 任务点。支持 2 倍速播放视频、鼠标移走不暂停、中途可随时关闭浏览器中断（已完成的进度保存在服务器端，重跑不受影响），只需提供一个课程章节 URL 即可自动刷完整门课。Quiz 需要自己完成。 > 原项目作者： kejaly https://github.com/kejaly/ucas english mooc ，感谢他的贡献。 > > 慕课的前端 ui |
 | [Littlefish12138/UCAS_Mooc_Helper](https://github.com/Littlefish12138/UCAS_Mooc_Helper) | 2026-04-03 21:23 | 2026-05-28 22:30 | Python | Python, Shell, HTML/CSS | Windows桌面应用（PySide6+CDP） | UCAS 慕课挂课工具 基于 CDP（Chrome DevTools Protocol）的自动化挂课工具，专为中国科学院大学 MOOC 平台设计。 --- 组成与实现 主要代码功能 - CDP 协议控制浏览器 ：无需 drivers.exe ，通过调试端口直接操控 Edge / Chrome。 - 灵活启动模式 ： - 自动启动（指定用户数据目录，可使用登录状态） - 无痕模式启动 - 连接已打开调试端口的现有浏览器 - 配置驱动元素定 |
 | [tang-ontheway/ucas-mooc-helper](https://github.com/tang-ontheway/ucas-mooc-helper) | 2026-05-09 09:57 | 2026-05-09 16:59 | JavaScript | JavaScript, JavaScript/TypeScript, Java | 用户脚本（油猴） | 🎓 UCAS MOOC 学习助手 > 专为中国科学院大学慕课平台打造的自动学习脚本，告别手动刷课，解放双手。 ✨ 功能亮点 - 📄 PPT 秒过 — 无需手动滑动，2秒自动完成文档任务点 - 🎬 视频自动播放 — 静音+2倍速，自动完成视频任务点 - ⏭️ 自动切换章节 — 当前节全部完成后自动跳转下一节，全程无人值守 - 🔁 智能轮询 — 每10秒检测一次任务点状态，完成即切换，不多等一秒 - 🛡️ 安全触发 — 调用平台自身完成接口 |
@@ -171,7 +177,7 @@
 | [skate-debug/UCAS-Evaluation-automator](https://github.com/skate-debug/UCAS-Evaluation-automator) | 2026-05-23 22:32 | 2026-05-23 22:51 | — | — | 浏览器控制台脚本 | University Evaluation Automator. |
 | [Jinddddd/ucas_evaluation_script](https://github.com/Jinddddd/ucas_evaluation_script) | 2026-05-11 16:23 | 2026-05-11 16:39 | JavaScript | JavaScript, JavaScript/TypeScript, Java | 用户脚本（油猴） | 中国科学院大学教师和课程评估自动脚本 自动填写中国科学院大学（UCAS）的课程评估和教师评估表单，支持批量评估。 功能特性 - ✅ 自动填写客观题（选择"非常符合"） - ✅ 自动填写主观题（支持自定义答案） - ✅ 自动填写多选题（修读原因等） - ✅ 等待验证码输入后自动提交 - ✅ 自动返回列表继续下一个评估 - ✅ 支持课程评估和教师评估 部署方法 1. 安装浏览器扩展 首先需要安装用户脚本管理器，推荐使用 Tampermonk |
 | [Chess9380/ucas-eval-extension](https://github.com/Chess9380/ucas-eval-extension) | 2026-04-27 19:03 | 2026-04-27 19:09 | JavaScript | JavaScript | 浏览器插件 | 国科大评教辅助填写 Chrome 扩展；这是一个用于中国科学院大学选课系统教师评估/课程评估页面的本地 Chrome Manifest V3 扩展。用户手动登录系统后，扩展会在评教页面右侧显示悬浮面板，辅助填写量表题和主观题，并在保存前要求用户在页面面板中主动确认。 |
-| [zfgincau/web_Agent](https://github.com/zfgincau/web_Agent) | 2026-01-27 23:02 | 2026-01-28 12:03 | JavaScript | JavaScript, JavaScript/TypeScript, Shell, Java, HTML/CSS, CSS, HTML | 浏览器插件 | 帮助UCASer（国科大）快捷完成课程评价，一键选课的功能。 |
+| [zfginucas/web_Agent](https://github.com/zfginucas/web_Agent) | 2026-01-27 23:02 | 2026-01-28 12:03 | JavaScript | JavaScript, JavaScript/TypeScript, Shell, Java, HTML/CSS, CSS, HTML | 浏览器插件 | 帮助UCASer（国科大）快捷完成课程评价，一键选课的功能。 |
 | [21White/UCAS-Course-Evaluate-SillyTool](https://github.com/21White/UCAS-Course-Evaluate-SillyTool) | 2025-10-31 10:29 | 2026-01-18 00:59 | JavaScript | JavaScript, JavaScript/TypeScript, Java | 用户脚本（油猴） | 中国科学院大学（国科大）课程评价工具懒人版，手把手教你一键搞定课评，不会用你来打我！ |
 | [XinchiXu/UCAS-Course-Evaluation](https://github.com/XinchiXu/UCAS-Course-Evaluation) | 2026-01-02 14:24 | 2026-01-09 11:21 | JavaScript | JavaScript, JavaScript/TypeScript, Java | 浏览器控制台脚本 | 中国科学院大学（国科大）选课系统课程评估模块脚本，一键快速 自动填充/填写 课程/教师 评估/评价表单内容。无需插件~无需配置环境~操作简单便捷，复制粘贴即可使用。小白友好，懒人必备，轻松应对DDL！ |
 | [suiqingying/ucas-course-eval-autofill](https://github.com/suiqingying/ucas-course-eval-autofill) | 2025-12-28 17:11 | 2025-12-28 21:33 | JavaScript | JavaScript, JavaScript/TypeScript, Java | 用户脚本（油猴） | UCAS 期末评估自动化 🎓 用于 UCAS 本科课程评估网站的 Tampermonkey 用户脚本。会自动选择每题的最高分项，并填写主观题文本。 功能 ✨ - ✅ 支持 SPA 评估填写页。 - ✅ 按每题最高分自动勾选（数值或文本判断）。 - ✅ 主观题随机填入多段预设文案。 - ❌ 不自动提交。 --- 安装与启用 🧩 1. 安装 Tampermonkey 浏览器扩展。 2. 一键安装入口： 👉 点击安装脚本 https://ra |
@@ -238,6 +244,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [zhangzhendan-Berkeley/UCAS-Desktop](https://github.com/zhangzhendan-Berkeley/UCAS-Desktop) | 2026-09-16 20:49 | 2026-09-23 12:13 | Python | course-planner, playwright, pyside6, python, system-tray, ucas, windows | 跨平台桌面应用（Python+Node.js） | 国科大 Windows 桌面助手：托盘后台运行、轻新课堂、讲座预约、选课规划与自动化、国科大在线视频/PDF；模块化集成与详细使用说明。 |
 | [Wu-Yijun/UCAS-Tool-Set](https://github.com/Wu-Yijun/UCAS-Tool-Set) | 2023-11-22 23:12 | 2026-03-13 18:44 | JavaScript | JavaScript | 用户脚本（油猴） | 国科大平台工具插件合集。包括自动选课插件、课程评价自动填写插件、心赏自动完成插件、国科大在线课程自动转跳插件 |
 | [CreeperLKF/UCAS-Web-Helper](https://github.com/CreeperLKF/UCAS-Web-Helper) | 2025-01-03 17:26 | 2025-05-12 12:40 | JavaScript | JavaScript, JavaScript/TypeScript, Java | 用户脚本（油猴） | 国科大网页小助手，支持课程下载、辅助评教等功能 |
 | [zhangzhao219/UCAS-scripts](https://github.com/zhangzhao219/UCAS-scripts) | 2022-09-24 08:31 | 2023-07-04 12:18 | Python | Python | 用户脚本（油猴） + 命令行脚本/工具 | 国科大研一期间的一些脚本；（使用时注意填充个人邮箱账号密码等信息） |

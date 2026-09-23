@@ -2,7 +2,7 @@
 
 涉及校内除教务系统外其他软件/网站的项目。
 
-> 共 81 个仓库 · 信息最后更新：2026-09-16
+> 共 81 个仓库 · 信息最后更新：2026-09-23
 
 ## 校园网/网络服务
 
@@ -26,7 +26,7 @@
 | [myzhibei/UCAS_Auto_Login_Campus_Network](https://github.com/myzhibei/UCAS_Auto_Login_Campus_Network) | 2022-11-09 21:01 | 2022-11-09 21:06 | — | — | Selenium自动化 | Script to automatically log into the UCAS campus network with a task schedule that starts whenever the system account is unlocked |
 | [hellolwt/ucas-srun](https://github.com/hellolwt/ucas-srun) | 2022-10-01 20:49 | 2022-09-24 16:38 | Python | Python, Shell | 命令行脚本/工具 | 国科大校园网深澜认证登录脚本，修改自BIT-srun-login-script[ https://github.com/coffeehat/BIT-srun-login-script ]感谢原作者提供此优秀工具。 |
 | [IanSmith123/ucas-wifi](https://github.com/IanSmith123/ucas-wifi) | 2019-09-09 18:51 | 2022-08-26 13:28 | Python | Python, Shell | 命令行脚本/工具 | WARNING UCAS 已经从锐捷更换到深澜认证系统，而 Github 上已有很多可用的深澜登录程序，故本项目不再维护。 UCAS-WIFI 命令行登录UCAS wifi 。 PyPI version https://img.shields.io/pypi/v/ucas-wifi.svg https://github.com/IanSmith123/ucas-wifi GitHub |
-| [Jon-WZQ/UCAS-Network-Login-for-SRUN](https://github.com/Jon-WZQ/UCAS-Network-Login-for-SRUN) | 2021-08-20 18:01 | 2021-09-09 16:02 | Python | Python, Go, C# | 命令行脚本/工具 | UCAS-Network-Login-for-SRUN 国科大校园网自动登录脚本，远程服务器无界面脚本登录。 目前满足2021年8月1日更新后的校园网门户网站。 Introdcution + This is a new website used by UCAS from 8/1/2021. + The version is SRunCGIAuthIntfSvr V1.18 B20210412. + Welcome for feedbac |
+| [Torches97/UCAS-Network-Login-for-SRUN](https://github.com/Torches97/UCAS-Network-Login-for-SRUN) | 2021-08-20 18:01 | 2021-09-09 16:02 | Python | Python, Go, C# | 命令行脚本/工具 | UCAS-Network-Login-for-SRUN 国科大校园网自动登录脚本，远程服务器无界面脚本登录。 目前满足2021年8月1日更新后的校园网门户网站。 Introdcution + This is a new website used by UCAS from 8/1/2021. + The version is SRunCGIAuthIntfSvr V1.18 B20210412. + Welcome for feedbac |
 | [RDSJC/UCAS-CampusNetwork-AutoLogin](https://github.com/RDSJC/UCAS-CampusNetwork-AutoLogin) | 2021-08-29 21:40 | 2021-08-31 21:03 | Python | Python | Selenium自动化 | 中国科学院大学(国科大)校园网自动登录脚本 |
 | [sud0why/UCAS_network](https://github.com/sud0why/UCAS_network) | 2019-08-26 18:54 | 2019-08-27 19:12 | — | — | 命令行脚本/工具 | 校园网辅助脚本，实现流量自由 |
 | [ChanceAroundYou/ucasAutoLog](https://github.com/ChanceAroundYou/ucasAutoLog) | 2017-04-06 05:06 | 2019-06-14 17:20 | Python | Python | 跨平台桌面应用（PyQt） | UCAS--国科大校园网自动登录程序 由于早已经毕业无法接触校园网环境，本软件很早以前就 停止维护 ，仅供参考 说明 本软件用于中国科学院大学校园网自动登录，若非我校校园网用户请勿下载使用（反正也用不了） 软件原理是寻找未修改默认密码的校园网账号，使用其流量 因手段不太光彩，且流量有限， 请勿大规模推广 功能 软件主要功能为 1. 自动登录（包括断线重连，一定时间切换账号） 2. 寻找可用账号（建议每隔5天运行一次，可以在 src 文件 |

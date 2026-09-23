@@ -2,13 +2,12 @@
 
 可称得上资源、但不绑定某门课程的通用内容。
 
-> 共 319 个仓库 · 信息最后更新：2026-09-16
+> 共 321 个仓库 · 信息最后更新：2026-09-23
 
 ## 其他国科大相关项目
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
-| [wanggongjun/tashan-assistant](https://github.com/wanggongjun/tashan-assistant) | 2026-08-27 22:44 | 2026-09-04 16:27 | 面向中国科学院大学 AI 实训课程的文本答疑与教学反馈闭环系统。 |
 | [Dstrue/UCAS_Astro_Assignments](https://github.com/Dstrue/UCAS_Astro_Assignments) | 2026-04-01 15:55 | 2026-04-01 15:55 | 把国科大天文系作业需要的函数尽可能多的打包在这个包里。 |
 | [ld178457/QT-UCAS-SerialPort](https://github.com/ld178457/QT-UCAS-SerialPort) | 2025-07-24 17:45 | 2025-07-24 18:31 | A serial communication assistant using QT suitable for researchers at the University of Chinese Academy of Sciences has been developed |
 | [Pixtella/ucasoj](https://github.com/Pixtella/ucasoj) | 2023-05-21 13:17 | 2023-06-21 18:40 | As is known to all, UCAS is a poor school and do not have a decent Online Judge.；Therefore, the UCAS ACMers gathers here to build their own one. |
@@ -21,6 +20,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
+| [zhenyulee816/ucas-beamer](https://github.com/zhenyulee816/ucas-beamer) | 2026-09-15 22:02 | 2026-09-15 22:09 | A privacy-cleaned UCAS Beamer presentation template |
 | [leitang520/ucas-slide](https://github.com/leitang520/ucas-slide) | 2026-09-11 16:14 | 2026-09-12 12:01 | 中国科学院大学（UCAS）Typst 演示文稿模板，基于 https://github.com/touying-typ/touying 创建 |
 | [jiashun-wang/ucas-research-proposal](https://github.com/jiashun-wang/ucas-research-proposal) | 2026-06-03 01:07 | 2026-08-26 02:54 | unofficial UCAS Research proposal |
 | [Muuuchen/Papers](https://github.com/Muuuchen/Papers) | 2026-06-29 22:55 | 2026-07-22 10:03 | ucasproposal 国科大开题报告 LaTeX 模板；页面右边点击： Clone or download -> Download Zip |
@@ -199,6 +199,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
+| [jerry-pig/Jerry_Pig_GoGoGo](https://github.com/jerry-pig/Jerry_Pig_GoGoGo) | 2026-08-31 12:24 | 2026-09-19 17:54 | 我的考研库 |
 | [Doomhamme-thrall/control_papers](https://github.com/Doomhamme-thrall/control_papers) | 2026-09-07 23:07 | 2026-09-14 22:41 | 97所院校的控制考研真题题库 |
 | [EscoffierZhou/22408_2027](https://github.com/EscoffierZhou/22408_2027) | 2025-08-22 18:58 | 2026-09-14 20:32 | Preparing 2027 graduate entrance exam (UCAS🎯) |
 | [wzm170/kaoyan-planner](https://github.com/wzm170/kaoyan-planner) | 2026-07-07 00:35 | 2026-09-02 10:34 | 考研长程备考指挥中心。内置国科大上海有机所 2026 招生信息：101 政治、201 英语一、619 物理化学(甲)、820 有机化学。 |
@@ -235,6 +236,7 @@
 | [Shu00111/UCAS-Notes](https://github.com/Shu00111/UCAS-Notes) | 2025-03-23 00:18 | 2026-03-30 16:03 | Note for the courses @UCAS |
 | [AutomationMaClassmate/UCAS_resource](https://github.com/AutomationMaClassmate/UCAS_resource) | 2025-01-12 18:21 | 2026-03-05 19:54 | 国科大研一集中学习（人工智能学院+计算机学院） |
 | [Gertese/Lecture-Notes-in-Particle-Physics-and-Nuclear-Physics-UCAS](https://github.com/Gertese/Lecture-Notes-in-Particle-Physics-and-Nuclear-Physics-UCAS) | 2025-11-22 11:32 | 2026-02-09 17:19 | 中国科学院大学粒子物理与原子核物理专业部分课程笔记。 |
+| [HungrySemiconductor/UCAS_2025Fall_0854](https://github.com/HungrySemiconductor/UCAS_2025Fall_0854) | 2026-01-22 18:59 | 2026-01-30 17:19 | 0854秋季学期多门课程（模式识别/计算机网络等）考点总结与往年考题PDF合集 |
 | [HarleyHan/UCAS_Course_2023](https://github.com/HarleyHan/UCAS_Course_2023) | 2024-01-22 20:11 | 2026-01-12 22:16 | 中国科学院大学2023-2024课程（更新中） |
 | [haoxiangzhao12138/UCAS_study_materials](https://github.com/haoxiangzhao12138/UCAS_study_materials) | 2025-12-21 23:07 | 2025-12-21 23:07 | 中国科学院大学电子信息硕士，研一在雁栖湖用到的一些资料 |
 | [MAdrid1011/UCAS-Course](https://github.com/MAdrid1011/UCAS-Course) | 2024-12-12 15:20 | 2025-06-03 08:00 | 2024-2025学年中国科学院大学研究生课程资料 |
