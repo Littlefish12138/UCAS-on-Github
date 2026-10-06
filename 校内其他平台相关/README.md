@@ -2,15 +2,18 @@
 
 涉及校内除教务系统外其他软件/网站的项目。
 
-> 共 81 个仓库 · 信息最后更新：2026-09-23
+> 共 88 个仓库 · 信息最后更新：2026-10-06
 
 ## 校园网/网络服务
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [KINGFIOX/portal-ucas-ac-cn](https://github.com/KINGFIOX/portal-ucas-ac-cn) | 2026-09-15 15:35 | 2026-09-30 12:42 | Python | — | 命令行脚本/工具 | Headless CLI for the UCAS Srun portal (portal.ucas.ac.cn): stdlib-only XXTEA auth, signs in other devices by IP/ac_id |
+| [GrassedgeT/ucas-ipgw](https://github.com/GrassedgeT/ucas-ipgw) | 2026-09-06 14:39 | 2026-09-06 14:39 | Rust | — | 跨平台桌面应用（Tauri+Svelte） + 移动端App（Tauri/Android） | 国科大校园网深澜认证客户端（Tauri 2+Rust，含Android端）：1:1移植portal.ucas.ac.cn登录页Portal.js的XXTEA加密流程，支持一键登录、在线状态查询、凭据本机保存与桌面小部件免开应用登录 |
 | [ChiamZhang/SRun-Network-Auto-Login](https://github.com/ChiamZhang/SRun-Network-Auto-Login) | 2026-03-30 11:42 | 2026-09-03 13:25 | Shell | Shell | 命令行脚本/工具+Windows桌面应用（Tkinter） | SRun-Network-Auto-Login 是一套面向深澜SRun 网关的命令行小工具，用来在终端里完成深澜（SRun）门户认证，适合不想每次手动打开浏览器、或需要开机/定时自动保活的场景。项目不依赖图形界面。目前已经支持北航 北理工 国科大 |
 | [AofPS01/ucas-net-keeper](https://github.com/AofPS01/ucas-net-keeper) | 2026-06-20 05:01 | 2026-07-18 19:49 | Python | Python, Shell | 命令行脚本/工具 | A tool to keep network connecting in UCAS. |
 | [Auroraee/ucas-auto-login](https://github.com/Auroraee/ucas-auto-login) | 2026-05-10 20:32 | 2026-06-16 11:54 | Python | Python | 命令行脚本/工具 | 国科大校园网自动登录 & 智能监控工具 (UCAS Srun portal auto-login) |
+| [eyeholeman2333/UCAS_Login](https://github.com/eyeholeman2333/UCAS_Login) | 2026-06-03 18:45 | 2026-06-03 18:47 | Python | — | 命令行脚本/工具 | 用于链接UCAS校园网认证的脚本，解释都在代码里了 |
 | [chensuhandsome/UCAS-Portal-Auto-Signin](https://github.com/chensuhandsome/UCAS-Portal-Auto-Signin) | 2026-04-30 04:03 | 2026-04-30 04:04 | PowerShell | PowerShell | PowerShell脚本 | This is a PowerShell script set for UCAS/SRun campus portal auto login. |
 | [winston0603/auto_login_for_UCAS](https://github.com/winston0603/auto_login_for_UCAS) | 2026-03-11 01:37 | 2026-03-11 01:41 | Python | Python | 命令行脚本/工具 | 国科大深澜认证自动登录 适用于命令行，没有图形界面、网络驱动齐全的嵌入式设备 或其他想要自动登录的Linux设备 需事先安装python环境、加密和请求包 以openwrt 24.10及之前 为例： opkg install python3-light python3-urllib python3-codecs python3-openssl 之后将本脚本下载到本地，赋予执行权限： chmod +x ./auto login.py 默认 |
 | [nemowang2003/ucas-portal-legacy](https://github.com/nemowang2003/ucas-portal-legacy) | 2025-11-24 23:06 | 2026-01-04 08:51 | Python | Python, Shell | 命令行脚本/工具 | 中国科学院大学 (UCAS) 校园网 Portal 认证命令行工具。 |
@@ -78,6 +81,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [0709ZRL/UCAS_Orchestra](https://github.com/0709ZRL/UCAS_Orchestra) | 2026-07-05 20:12 | 2026-09-23 16:37 | JavaScript | — | Web应用（Express+原生HTML前端） | 国科大民族管弦乐团内部管理平台（Node/Express+MySQL，附微信小程序API）：团员声部档案、排练/演出通知与报名、10米内定位打卡、出勤统计大屏与Excel导出、琴房预约、乐谱与后勤管理 |
 | [BeWaterMyFriend7/Ucats](https://github.com/BeWaterMyFriend7/Ucats) | 2021-10-10 11:51 | 2026-03-13 01:34 | — | — | 移动端App（微信小程序） | 国科大猫咪图鉴——小程序ucats，基于北大猫协修改。增强和优化了后管的修改编辑，支持图片编辑修改，包括头像的编辑，更加方便 |
 | [wutianze/cap](https://github.com/wutianze/cap) | 2018-11-28 01:02 | 2023-03-24 05:11 | — | — | Web应用（Spring Boot） | Ucas Pictures and Data Store System. |
 | [Za-ck/question_answering_bot](https://github.com/Za-ck/question_answering_bot) | 2022-12-10 21:52 | 2022-12-11 02:08 | — | — | Web应用（Flask） | a question-answering bot |
@@ -111,6 +115,7 @@
 | [Edward-lyz/UCAS-checkhelper](https://github.com/Edward-lyz/UCAS-checkhelper) | 2022-09-20 10:08 | 2022-09-21 09:23 | Python | Python, HTML/CSS | 命令行脚本/工具 | UCAS 国科大每日疫情打卡自动化助手 所需环境： - python3 - requests 安装指令： pip install requests - pushplus注册 后文会讲 Step 1：下载本仓库源码 photos/photo1.png Step 2: 获取所需cookie - 登录此网站 https://app.ucas.ac.cn/site/dailyReport/reportAll?appid=9 - 点开chrome |
 | [SimonLiu1999/covid_reporter](https://github.com/SimonLiu1999/covid_reporter) | 2022-09-16 14:08 | 2022-09-16 14:13 | Python | Python | 命令行脚本/工具 | ucas cronavirus report；适用于国科大企业微信平台的疫情每日打卡脚本。 |
 | [barryZZJ/ucas_cronavirus_report](https://github.com/barryZZJ/ucas_cronavirus_report) | 2022-08-11 12:53 | 2022-09-06 12:20 | Python | Python | 命令行脚本/工具 | 国科大疫情自动打卡脚本，根据上次提交记录生成本次提交记录，可选择账号密码登录或cookies登录。 |
+| [iscas-glm/auto_check-in-ucas](https://github.com/iscas-glm/auto_check-in-ucas) | 2022-08-31 22:48 | 2022-09-01 00:16 | Python | — | Selenium自动化 | Selenium 无头 Chrome 自动完成国科大 app.ucas.ac.cn 每日健康打卡：模拟 SEP 账号登录并进入疫情防控问卷，自动勾选校区等选项提交，可配 crontab 定时执行 |
 | [LivXue/get-away-now](https://github.com/LivXue/get-away-now) | 2020-09-12 20:41 | 2022-08-24 11:22 | — | — | 纯HTML | Get away from UCAS!!! |
 | [yusanshi/ucas-checkin](https://github.com/yusanshi/ucas-checkin) | 2021-08-19 15:51 | 2022-07-18 23:54 | Python | Python, Shell | Selenium自动化 | 国科大每日健康打卡 中国科学院大学每日健康打卡脚本 Headless Browsers 版，中科大学生请勿使用。 背景 国科大每日健康打卡系统的字段经常变动，采用手动 POST 的思路时可能需要频繁更改代码，而采用 headless browsers 模拟前端操作的思路，当字段发生变化时，手动打卡一次即可，无需更改代码。 免责声明 1. 仅用于中国科学院大学每日健康打卡，其他高校（如中科大）学生请勿使用； 2. 本脚本仅用于辅助使用者减 |
 | [xuzh-glhf/covid-19_220619](https://github.com/xuzh-glhf/covid-19_220619) | 2022-06-19 12:10 | 2022-06-19 12:20 | Python | Python | 命令行脚本/工具 | ucas-covid19 111；国科大疫情防控每日填报助手，用于解决忘记填写企业微信中身体状况每日打卡的问题。 |
@@ -131,6 +136,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [alphayangyang/UCASGA_Reservation_System](https://github.com/alphayangyang/UCASGA_Reservation_System) | 2026-08-08 21:27 | 2026-09-17 17:56 | Python | — | — | 果壳琴房预约 QQ Bot，面向果壳吉协琴房预约场景的可维护版本。 |
 | [Chasing1020/UCAS-Badminton](https://github.com/Chasing1020/UCAS-Badminton) | 2024-04-10 22:26 | 2024-05-07 23:23 | Python | Python | 命令行脚本/工具 | A tool for automatically booking badminton courts of Yanqi Lake Campus of the UCAS \| 国科大雁栖湖校区羽毛球馆网上自动预约工具 |
 | [AlonzoLAU/PCRA](https://github.com/AlonzoLAU/PCRA) | 2022-03-27 13:07 | 2022-04-27 13:13 | Python | Python | 命令行脚本/工具 | Program of Court Reservation of University of Chinese Academy of Sciences PCRA；中国科学院大学 雁栖湖校区 运动场地预约程序 |
 
@@ -138,4 +144,5 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
-| [shezchen/UCAS_CloudApi](https://github.com/shezchen/UCAS_CloudApi) | 2026-07-20 17:52 | 2026-08-13 20:55 | — | — | Web应用（Go） | 【果壳云中转仓库】AxonHub - All-in-one AI Development Platform；Use any SDK. Access any model. Zero code changes. |
+| [aynls/UCAS_CloudApi](https://github.com/aynls/UCAS_CloudApi) | 2026-07-20 17:52 | 2026-10-02 22:40 | Go | — | Web应用（Go+React） | 国科大校内AI共享网关（基于AxonHub二次开发）：国科大邮箱注册并创建个人API Key，走OpenAI/Anthropic/Gemini兼容接口；同学捐赠渠道统一调度，配日/周有效Token额度、捐赠钱包与用量排行 |
+| [shezchen/UCAS_CloudApi](https://github.com/shezchen/UCAS_CloudApi) | 2026-07-20 17:52 | 2026-10-02 22:40 | — | — | Web应用（Go） | 【果壳云中转仓库】AxonHub - All-in-one AI Development Platform；Use any SDK. Access any model. Zero code changes. |

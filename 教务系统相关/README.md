@@ -2,7 +2,7 @@
 
 涉及学校教务系统的辅助工具。
 
-> 共 203 个仓库 · 信息最后更新：2026-09-23
+> 共 220 个仓库 · 信息最后更新：2026-10-06
 
 ## 教务系统优化/统一入口
 
@@ -23,8 +23,8 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [ANEWCAN/ucas-grade-monitor](https://github.com/ANEWCAN/ucas-grade-monitor) | 2026-07-30 21:24 | 2026-10-01 15:38 | Java | Java, Shell, Python, HTML | 移动端App（Android原生） | 监控你的中国科学院大学成绩单变化并及时推送 \| Monitor the changes in your school report and notify promptly |
 | [restar682/ucas-gpa-helper](https://github.com/restar682/ucas-gpa-helper) | 2026-07-22 12:36 | 2026-08-29 16:18 | JavaScript | JavaScript, JavaScript/TypeScript, Java, C# | 用户脚本（油猴） | UCAS GPA 助手 适配新版中国科学院大学本科生成绩页面的用户脚本。 功能 - 自动识别成绩、学分和学期列 - 计算总 GPA - 计算加权平均分 - 显示分学期 GPA - 优先使用补考总评成绩 - 支持显示和隐藏 GPA 面板 - 自动记住面板显示状态 安装 请先安装 Tampermonkey https://www.tampermonkey.net/ 或其他兼容的用户脚本管理器。 然后点击下方链接安装脚本： 前往 Greasy |
-| [ANEWCAN/ucas-grade-monitor](https://github.com/ANEWCAN/ucas-grade-monitor) | 2026-07-30 21:24 | 2026-08-27 15:35 | Java | Java, Shell, Python, HTML | 移动端App（Android原生） | 监控你的中国科学院大学成绩单变化并及时推送 \| Monitor the changes in your school report and notify promptly |
 | [ANEWCAN/ucas-grade-scraper](https://github.com/ANEWCAN/ucas-grade-scraper) | 2026-07-30 16:03 | 2026-07-30 16:34 | Python | Python, Shell, Go, HTML/CSS, GitHub Actions, Makefile | 命令行脚本/工具 | 获取你在中国科学院大学的期末成绩 \| Get your final grades of courses at the UCAS |
 | [SilWhite/UCAS-Realtime-GPA](https://github.com/SilWhite/UCAS-Realtime-GPA) | 2024-07-29 13:30 | 2024-10-21 14:37 | — | — | 浏览器插件+用户脚本（油猴） | - 用于实时计算UCAS绩点的插件；- 假期没事 2024.7 ，编一些代码，故写此插件 |
 | [SjJ1017/ucourses](https://github.com/SjJ1017/ucourses) | 2024-02-27 05:50 | 2024-08-01 18:28 | — | — | 纯HTML | A web-based tool for analyzing and visualizing average grades of 2021 UCAS undergraduates across courses, with searchable filtering, grade sorting, and course-level distribution curves based on five semesters of anonymized data. |
@@ -39,13 +39,21 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [ljcest/ucas-course-schedule-exporter](https://github.com/ljcest/ucas-course-schedule-exporter) | 2026-09-28 21:25 | 2026-09-29 20:48 | JavaScript | — | 用户脚本（油猴） | 将国科大课表导出为 WakeUp 课表支持格式的 csv 文件 |
 | [raine-w/HIAS-lessons](https://github.com/raine-w/HIAS-lessons) | 2026-09-03 22:42 | 2026-09-23 17:06 | HTML | — | 纯HTML | 中国科学院大学杭州高等研究院 2026–2027 学年 秋季选课浏览与模拟工具。浏览器直接打开即可使用。 |
+| [paraliine/ucas-class-schedule](https://github.com/paraliine/ucas-class-schedule) | 2026-09-06 13:54 | 2026-09-19 16:08 | JavaScript | — | 移动端App（Capacitor） | 国科大课表App（Capacitor+Android）v1.3.3：保留课程目录、选课方案与冲突检测，新增可调整大小的今日课程与本周课表桌面小组件，计划副本常驻原生层、午夜自动刷新，附仪器化测试与2999门课程库 |
+| [whale0417-ucas/ucas-class-schedule](https://github.com/whale0417-ucas/ucas-class-schedule) | 2026-09-17 00:23 | 2026-09-17 10:16 | JavaScript | — | 移动端App（Capacitor+Android） | 国科大课表安卓应用最终完整版（Capacitor+原生小组件）：内置2998门2026秋课程与大纲，支持选课方案与冲突检测、按课程编码批量添加、教学周自动定位、JSON备份、离线HTML课表导出，配Actions自动构建APK |
+| [whale0417-ucas/-](https://github.com/whale0417-ucas/-) | 2026-09-17 09:34 | 2026-09-17 09:49 | JavaScript | — | 移动端App（Capacitor+Android） | 国科大课表安卓应用（Capacitor+原生桌面小组件）：内置2998门2026秋课程与大纲，支持选课方案、冲突检测、按课程编码批量添加、JSON备份与离线HTML课表导出；目录完整但未配CI，为四次上传尝试之一 |
+| [whale0417-ucas/schedule](https://github.com/whale0417-ucas/schedule) | 2026-09-17 00:16 | 2026-09-17 00:19 | JavaScript | — | 移动端App（Capacitor+Android） | 国科大课表安卓应用的再次平铺上传（与kebiao仓库内容逐字节相同，仅晚16分钟）：文件全部散落根目录未整理，工作流误置不生效；功能含选课方案、冲突检测、离线HTML课表导出与桌面小组件 |
+| [whale0417-ucas/kebiao](https://github.com/whale0417-ucas/kebiao) | 2026-09-16 23:58 | 2026-09-17 00:03 | JavaScript | — | 移动端App（Capacitor+Android） | 国科大课表安卓应用的平铺上传尝试：全部源码与Android工程文件散落仓库根目录（含大量"(1)"式重复副本），Actions工作流误置根目录不生效；功能同正式版：选课方案、冲突检测、课表导出与桌面小组件 |
+| [jiad88376-coder/kebiao-ucas](https://github.com/jiad88376-coder/kebiao-ucas) | 2026-09-04 19:27 | 2026-09-16 14:21 | JavaScript | — | Web应用（原生JS+Supabase） | 「课壳」国科大课表PWA（原生JS+Supabase）：粘贴课程代码生成整学期课表并检测周次级冲突，含笔记/作业/考试管理、云同步、.ics日历与Web Push提醒，另设论坛与漂流瓶社区，覆盖校本部/杭高院/青岛三地 |
 | [MegaSuite/sep2ics](https://github.com/MegaSuite/sep2ics) | 2026-09-10 12:52 | 2026-09-14 14:14 | Python | — | 命令行脚本/工具 | 将国科大sep系统课表导出为 iCalendar |
 | [rivenmu/Class-Schedule-for-MBA](https://github.com/rivenmu/Class-Schedule-for-MBA) | 2026-09-01 22:31 | 2026-09-10 20:51 | HTML | HTML, Python, Shell, HTML/CSS, JavaScript | Web应用（Express） | Class Schedule for MBA 2026 Batch at University of Chinese Academy of Sciences |
 | [fnb666888/course-timetable-downloader](https://github.com/fnb666888/course-timetable-downloader) | 2026-09-10 20:35 | 2026-09-10 20:49 | JavaScript | — | 用户脚本（油猴） | 国科大 MOOC 课表一键导出（Tampermonkey 油猴脚本），支持 ICS / CSV / JSON 三格式导出，可导出自己或他人的课表分享链接。 |
 | [JiuYe3537572122/Schedule-For-UCAS](https://github.com/JiuYe3537572122/Schedule-For-UCAS) | 2026-09-10 15:22 | 2026-09-10 20:35 | Dart | — | 移动端App（Flutter） | 一款为国科大学子设计的课表 App |
 | [AprLsity/UCAS-Timetable](https://github.com/AprLsity/UCAS-Timetable) | 2026-09-09 23:45 | 2026-09-09 23:57 | Java | — | 移动端App（Android原生，Java） | A light Android app for UCAS. |
 | [WindFromKadath/UCAS-Course-Selector](https://github.com/WindFromKadath/UCAS-Course-Selector) | 2026-09-09 14:28 | 2026-09-09 15:52 | Python | — | 跨平台桌面应用（PySide6） | 基于 PySide6 的中国科学院大学研究生选课模拟器，支持课表导入、多维筛选、周视图排课、冲突检测与多格式导出。 |
+| [QDYSZS/AaronChou313-UCAS-lessons](https://github.com/QDYSZS/AaronChou313-UCAS-lessons) | 2026-09-08 22:35 | 2026-09-08 22:36 | HTML | — | 纯HTML | 国科大选课模拟器网页：内置2026秋京内/京外/研究所/基地与2027春开课数据，支持课程筛选收藏、冲突检测、模拟周课表与WakeUp格式CSV导出，附jwba.ucas.ac.cn大纲采集脚本 |
 | [AaronChou313/UCAS-lessons](https://github.com/AaronChou313/UCAS-lessons) | 2026-09-01 23:22 | 2026-09-07 15:22 | HTML | HTML, Python, Shell, HTML/CSS | 纯HTML | 中国科学院大学 2026–2027 学年选课浏览与模拟工具。单个 HTML 文件，无需安装、无需联网，浏览器直接打开即可使用。 |
 | [ProerLoneW/ucas-schedule-wakeup](https://github.com/ProerLoneW/ucas-schedule-wakeup) | 2026-09-06 00:17 | 2026-09-06 14:49 | HTML | Python, Skill | Python, Skill | 将课表导出为 wakeup 课程表可识别的表格格式。包含供Agent使用的 Skill 和 Python 脚本。 |
 | [GZWSAMA/guokeda-course-selection-simulator](https://github.com/GZWSAMA/guokeda-course-selection-simulator) | 2026-09-01 21:30 | 2026-09-04 16:28 | HTML | HTML, HTML/CSS | 纯HTML | 一个面向中国科学院大学选课场景的离线模拟选课网页，支持课程检索、课表冲突分析与按时间推荐；个人选课数据仅保存在浏览器 Web 缓存（localStorage）中，不上传云端 |
@@ -81,9 +89,13 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
-| [WXRIW/UCAS-Sign-In](https://github.com/WXRIW/UCAS-Sign-In) | 2026-09-16 16:46 | 2026-09-23 13:31 | Swift | — | 移动端App（Swift+C#） | UCAS 果壳签到 app，为国科大轻新课堂打造的多平台原生客户端，支持课表查询、课程签到、动态二维码生成和课程提醒。 |
+| [ucasmichael/UCAS-Course-Sign-in](https://github.com/ucasmichael/UCAS-Course-Sign-in) | 2026-09-29 10:34 | 2026-09-29 10:53 | TypeScript | — | Web应用（Next.js+TypeScript） | UCAS course sign-in tool |
+| [WXRIW/UCAS-Sign-In](https://github.com/WXRIW/UCAS-Sign-In) | 2026-09-16 16:46 | 2026-09-28 19:09 | Swift | — | 移动端App（Swift+C#） | UCAS 果壳签到 app，为国科大轻新课堂打造的多平台原生客户端，支持课表查询、课程签到、动态二维码生成和课程提醒。 |
+| [zhan-nine/UCAS-Sign-in](https://github.com/zhan-nine/UCAS-Sign-in) | 2026-09-15 23:47 | 2026-09-26 10:03 | Kotlin | — | 移动端App（Android原生，Kotlin） | 面向国科大轻新课堂 / iClass 的 Android 客户端：当天课程查询、一键签到、二维码时间轴同步、HyperOS 桌面/负一屏小部件。 |
+| [CodeWenjiu/ucase_course_signin](https://github.com/CodeWenjiu/ucase_course_signin) | 2026-09-22 14:35 | 2026-09-25 23:25 | Rust | — | 命令行脚本/工具 | 国科大轻新课堂（iclass.ucas.edu.cn）课程签到 Rust 工具集：复刻官方安卓 App 接口实现登录与课表查询，含 CLI 与 ratatui TUI 常驻进程，课前随机 1~5 分钟自动签到，支持服务器时间校准与失败重试 |
 | [Dainty-cyber/UCAS-Course-main-plus](https://github.com/Dainty-cyber/UCAS-Course-main-plus) | 2026-09-22 14:19 | 2026-09-22 15:43 | TypeScript | — | Web应用（Next.js） | 果壳签到 |
-| [zhan-nine/UCAS-Sign-in](https://github.com/zhan-nine/UCAS-Sign-in) | 2026-09-15 23:47 | 2026-09-15 23:47 | Kotlin | — | 移动端App（Android原生，Kotlin） | 面向国科大轻新课堂 / iClass 的 Android 客户端：当天课程查询、一键签到、二维码时间轴同步、HyperOS 桌面/负一屏小部件。 |
+| [SiyeW/UCAS-iClass-Desktop](https://github.com/SiyeW/UCAS-iClass-Desktop) | 2026-09-19 00:20 | 2026-09-20 04:58 | Kotlin | — | 跨平台桌面应用（Kotlin+Compose） | 国科大轻新课堂（iclass.ucas.edu.cn）Windows 桌面客户端（Kotlin Compose Desktop）：复刻官方安卓接口，支持登录、课表查询、签到二维码生成、手动签到与可选自动签到、系统托盘、DPAPI 凭据保存 |
+| [576690/MengSign](https://github.com/576690/MengSign) | 2026-09-19 11:03 | 2026-09-19 11:22 | TypeScript | — | Web应用（Next.js+TypeScript） | UCAS course and attendance PWA built with Next.js |
 | [SparkBubble/ucas-course-sign-in-local](https://github.com/SparkBubble/ucas-course-sign-in-local) | 2026-09-14 18:33 | 2026-09-14 19:11 | Python | — | 跨平台桌面应用（Python/PyInstaller本地打包） | UCAS 课程查询与签到二维码生成本地工具 |
 | [lccipher/UCAS-Course-Sign-in](https://github.com/lccipher/UCAS-Course-Sign-in) | 2026-03-25 22:57 | 2026-06-10 13:08 | TypeScript | TypeScript, JavaScript/TypeScript, Shell, HTML/CSS, CSS, JavaScript | Web应用（Next.js） | UCAS \| 国科大 \| 果壳 \| 课程查询与签到二维码生成工具 |
 | [MosRat/ucas-iclass-checkin](https://github.com/MosRat/ucas-iclass-checkin) | 2026-04-22 23:41 | 2026-05-14 19:08 | Rust | Rust, JavaScript/TypeScript, Shell, Java, GitHub Actions, Vue, TypeScript | 跨平台桌面应用（Tauri） + 移动端App（Tauri/Android） + 命令行脚本/工具 | Rust workspace for UCAS iCLASS login, schedule query, check-in, Tauri desktop/mobile GUI, and automation. |
@@ -94,6 +106,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [dky-2/UCAS-mooc-exporter](https://github.com/dky-2/UCAS-mooc-exporter) | 2026-09-28 15:15 | 2026-09-28 15:27 | PowerShell | — | PowerShell脚本 | 国科大在线-学生作业附件批量导出并命名（助教端） |
 | [ninewilli/ucas-mooc-aq](https://github.com/ninewilli/ucas-mooc-aq) | 2026-09-18 00:18 | 2026-09-23 12:25 | Python | — | 跨平台桌面应用（Python+Tkinter+Selenium） | 国科大慕课自动学习工具：按目录自动看视频、读PPT、填章节测验并跳过已完成内容，附打包版可直接运行 |
 | [ninewilli/UCAS-MOOC-ANSWER](https://github.com/ninewilli/UCAS-MOOC-ANSWER) | 2026-09-16 17:47 | 2026-09-17 18:15 | Python | — | 命令行脚本/工具 | 国科大慕课答案填充器：读取本地答案表自动填写测验的单选/多选/判断/文本题并保存 |
 | [wendychan03/ucas-mooc-helper](https://github.com/wendychan03/ucas-mooc-helper) | 2026-05-31 00:40 | 2026-05-31 00:43 | JavaScript | JavaScript, Python, JavaScript/TypeScript, Go, Java, HTML/CSS | 命令行脚本/工具 | 前言 本项目可自动完成国科大硕士学位英语（慕课学习）课程中的视频任务点和 PDF 任务点。支持 2 倍速播放视频、鼠标移走不暂停、中途可随时关闭浏览器中断（已完成的进度保存在服务器端，重跑不受影响），只需提供一个课程章节 URL 即可自动刷完整门课。Quiz 需要自己完成。 > 原项目作者： kejaly https://github.com/kejaly/ucas english mooc ，感谢他的贡献。 > > 慕课的前端 ui |
@@ -125,6 +138,7 @@
 | [Uc207Pr4f57t9-251/UCAS_course_watcher](https://github.com/Uc207Pr4f57t9-251/UCAS_course_watcher) | 2025-03-11 00:22 | 2025-03-11 00:31 | — | — | 命令行脚本/工具 | UCAS course full time watcher. For those who need to wait for others to drop a course before they can add it. |
 | [pkq625/ucas-course-quickfinder](https://github.com/pkq625/ucas-course-quickfinder) | 2024-06-04 14:54 | 2024-06-04 14:58 | JavaScript | JavaScript, JavaScript/TypeScript, Java | 浏览器控制台脚本 | ucas-course-quickfinder 额。。用来快速选课的，比较笨的方法（自用） |
 | [CJ-xchina/ucas-course-select](https://github.com/CJ-xchina/ucas-course-select) | 2024-06-04 11:58 | 2024-06-04 12:54 | HTML | HTML, Python, HTML/CSS | Selenium自动化 | helper of ucas course selection |
+| [A-Stupid-Sun/Enroll-helper](https://github.com/A-Stupid-Sun/Enroll-helper) | 2023-09-04 20:35 | 2023-09-11 20:49 | Python | — | 命令行脚本/工具 | 国科大选课抢课脚本：SEP（sep.ucas.ac.cn）登录后操作选课系统 jwxkts2.ucas.ac.cn 循环抢课，ddddocr 识别登录与选课验证码，自动处理时间冲突/课程已满，另可查询成绩单与 GPA |
 | [bazingaW/ucas_class_enrollment_assistant](https://github.com/bazingaW/ucas_class_enrollment_assistant) | 2023-06-08 15:57 | 2023-09-09 12:47 | — | — | 用户脚本（油猴） | UCAS Class Enrollment Assistant；\|筛选学院页面\|选择课程页面\| |
 | [linkedlist771/UCAS-CourseGrabber](https://github.com/linkedlist771/UCAS-CourseGrabber) | 2023-09-02 16:26 | 2023-09-02 16:26 | — | — | 其他 | 这个项目是基于前者项目来完成，然后制作了UI界面。 |
 | [myetyet/ucas-jwxk](https://github.com/myetyet/ucas-jwxk) | 2023-07-13 14:15 | 2023-07-13 14:17 | Python | Python, Shell | 命令行脚本/工具 | UCAS选课监控助手 脚本说明 脚本将使用用户提供的用户名与密码登录到SEP平台，在教务选课系统中获取当前学期的所有课程，并开始监控用户所需课程是否尚有名额余量。 使用方法 shell python main.py 用户名 密码 课程编号1 课程编号2 ... 例： shell python main.py zhangsan66@mails.ucas.ac.cn zs Password 010108MGX006H 030100M0700 |
@@ -159,6 +173,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
+| [LLL0u1s/UCAS-humanityLecture](https://github.com/LLL0u1s/UCAS-humanityLecture) | 2026-09-24 19:01 | 2026-09-24 19:11 | JavaScript | — | 用户脚本（油猴） | 国科大讲座报名系统（xkcts.ucas.ac.cn）油猴脚本：在人文讲座报名按钮旁追加「忽略时间报名」，把报名时段改写为当天 23:00-23:30，绕过报名时间限制 |
 | [Yi-Jun-Wu/UCAS-Lectures](https://github.com/Yi-Jun-Wu/UCAS-Lectures) | 2026-03-18 18:09 | 2026-04-30 15:13 | TypeScript | TypeScript, JavaScript/TypeScript, Shell, HTML/CSS, GitHub Actions, CSS, HTML | Web应用（React） | 本项目包含中国科学院大学（UCAS）讲座信息的公开数据源，以及一个用于直观展示讲座安排的现代化 Web 周历应用。 |
 | [FYTJ/ucas-humanity-lecture-bot](https://github.com/FYTJ/ucas-humanity-lecture-bot) | 2026-03-18 02:30 | 2026-03-18 02:53 | TypeScript | TypeScript, Python, JavaScript/TypeScript, Shell, PowerShell | 命令行脚本/工具 | 基于 Playwright、TypeScript 和 ddddocr 的国科大人文讲座自动报名工具，支持 SEP 登录、验证码识别、按时间规则筛选、定时巡检与自动报名。 |
 | [jasonshelter0/ucas-sep-schedule-exporter](https://github.com/jasonshelter0/ucas-sep-schedule-exporter) | 2025-11-11 11:47 | 2025-12-01 13:12 | HTML | HTML, Shell, HTML/CSS, TypeScript, JavaScript | 浏览器插件 | UCAS-SEP 科学前沿讲座信息导出助手，帮你导出讲座信息为 .ics 文件，快速导入各大日历 |
@@ -166,6 +181,7 @@
 | [xyanmi/inucas-YanQiLake](https://github.com/xyanmi/inucas-YanQiLake) | 2024-04-19 19:06 | 2024-07-23 12:30 | Python | Python, Batchfile | 文档/资料 + Windows桌面应用（Tkinter） | Some useful things while 集中教学 in Yan Qi Lake, Beijing，包含中国科学院大学人文讲座预约脚本 |
 | [sdogsq/UCAS-Humanity-Lecture-AutoChecker](https://github.com/sdogsq/UCAS-Humanity-Lecture-AutoChecker) | 2019-12-04 21:26 | 2019-12-04 21:26 | Python | Python | 命令行脚本/工具 | 可自动检查人文讲座及报名的Python脚本。若报名成功将以邮件形式通知。挂在服务器上运行效果良好。 较早前写的脚本，自用，代码比较乱。讲座已打卡完毕。  |
 | [htfhxx/UCAS_HumanityLecture_Detector](https://github.com/htfhxx/UCAS_HumanityLecture_Detector) | 2019-10-12 13:25 | 2019-10-11 17:32 | Python | Python | 命令行脚本/工具 | 国科大人文讲座监测及自动报名脚本 自动报名待测试 环境依赖 python 3.6 sh pip install -r requirements.txt 使用 修改配置文件 config , 格式如下 yaml sep账号 username: xiaoming@163.com sep密码 password: mimamima 是否自动报名 autoChoose: False 查询 |
+| [hustqy/getLecture](https://github.com/hustqy/getLecture) | 2016-05-05 19:54 | 2016-05-05 20:10 | Python | — | 命令行脚本/工具 | Scrapy 爬虫：登录国科大 SEP（sep.ucas.ac.cn），进入课程平台 course.ucas.ac.cn 指定课程站点，从 Resources 下载全部课件到本地（Python 2 旧代码） |
 
 ## 课程评估/评教
 
@@ -244,7 +260,8 @@
 
 | 仓库 | 发布时间 | 最后更新 | 主要语言 | 主要技术栈 | 类别 | 仓库描述 |
 |---|---|---|---|---|---|---|
-| [zhangzhendan-Berkeley/UCAS-Desktop](https://github.com/zhangzhendan-Berkeley/UCAS-Desktop) | 2026-09-16 20:49 | 2026-09-23 12:13 | Python | course-planner, playwright, pyside6, python, system-tray, ucas, windows | 跨平台桌面应用（Python+Node.js） | 国科大 Windows 桌面助手：托盘后台运行、轻新课堂、讲座预约、选课规划与自动化、国科大在线视频/PDF；模块化集成与详细使用说明。 |
+| [zhangzhendan-Berkeley/UCAS-Desktop](https://github.com/zhangzhendan-Berkeley/UCAS-Desktop) | 2026-09-16 20:49 | 2026-09-29 18:39 | Python | course-planner, playwright, pyside6, python, system-tray, ucas, windows | 跨平台桌面应用（Python+Node.js） | 国科大 Windows 桌面助手：托盘后台运行、轻新课堂、讲座预约、选课规划与自动化、国科大在线视频/PDF；模块化集成与详细使用说明。 |
+| [JiangLing-js/UCAS-Campus-Assistant](https://github.com/JiangLing-js/UCAS-Campus-Assistant) | 2026-09-09 23:35 | 2026-09-10 22:38 | JavaScript | — | Web应用（Node.js）+ 浏览器插件 | 国科大本地校园工作台（Node+Chrome扩展）：一键同步SEP通知、课表、科学前沿讲座、慕课课程、团委二课、校园网用量、邮件标题；DeepSeek对话与18个MCP工具；本地DDL识别、延后提醒、ICS导出；选课数据导入与时间冲突检查 |
 | [Wu-Yijun/UCAS-Tool-Set](https://github.com/Wu-Yijun/UCAS-Tool-Set) | 2023-11-22 23:12 | 2026-03-13 18:44 | JavaScript | JavaScript | 用户脚本（油猴） | 国科大平台工具插件合集。包括自动选课插件、课程评价自动填写插件、心赏自动完成插件、国科大在线课程自动转跳插件 |
 | [CreeperLKF/UCAS-Web-Helper](https://github.com/CreeperLKF/UCAS-Web-Helper) | 2025-01-03 17:26 | 2025-05-12 12:40 | JavaScript | JavaScript, JavaScript/TypeScript, Java | 用户脚本（油猴） | 国科大网页小助手，支持课程下载、辅助评教等功能 |
 | [zhangzhao219/UCAS-scripts](https://github.com/zhangzhao219/UCAS-scripts) | 2022-09-24 08:31 | 2023-07-04 12:18 | Python | Python | 用户脚本（油猴） + 命令行脚本/工具 | 国科大研一期间的一些脚本；（使用时注意填充个人邮箱账号密码等信息） |

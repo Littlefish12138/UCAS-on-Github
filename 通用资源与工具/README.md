@@ -2,12 +2,15 @@
 
 可称得上资源、但不绑定某门课程的通用内容。
 
-> 共 321 个仓库 · 信息最后更新：2026-09-23
+> 共 345 个仓库 · 信息最后更新：2026-10-06
 
 ## 其他国科大相关项目
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
+| [MinString/synthesis](https://github.com/MinString/synthesis) | 2026-08-31 18:41 | 2026-10-02 10:53 | 合成国科大：一个以高校校徽为主题的物理合成游戏。 |
+| [SZhang0314/ucas-physics-faculty](https://github.com/SZhang0314/ucas-physics-faculty) | 2026-10-01 17:26 | 2026-10-02 00:38 | Searchable directory of physics & physical sciences faculty at the University of Chinese Academy of Sciences (UCAS) |
+| [hululu0628/HululuTools-UCAS](https://github.com/hululu0628/HululuTools-UCAS) | 2026-09-20 22:38 | 2026-09-20 22:57 | 【仅readme】在学校用到的一些妙妙工具汇总 |
 | [Dstrue/UCAS_Astro_Assignments](https://github.com/Dstrue/UCAS_Astro_Assignments) | 2026-04-01 15:55 | 2026-04-01 15:55 | 把国科大天文系作业需要的函数尽可能多的打包在这个包里。 |
 | [ld178457/QT-UCAS-SerialPort](https://github.com/ld178457/QT-UCAS-SerialPort) | 2025-07-24 17:45 | 2025-07-24 18:31 | A serial communication assistant using QT suitable for researchers at the University of Chinese Academy of Sciences has been developed |
 | [Pixtella/ucasoj](https://github.com/Pixtella/ucasoj) | 2023-05-21 13:17 | 2023-06-21 18:40 | As is known to all, UCAS is a poor school and do not have a decent Online Judge.；Therefore, the UCAS ACMers gathers here to build their own one. |
@@ -20,6 +23,10 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
+| [likecanyon/UCAS_MidTermReport_LaTexTemplate](https://github.com/likecanyon/UCAS_MidTermReport_LaTexTemplate) | 2026-10-01 09:44 | 2026-10-01 10:54 | 中国科学院大学研究生学位论文中期报告LaTex模板 |
+| [Hepisces/ucas-latex-homework](https://github.com/Hepisces/ucas-latex-homework) | 2026-09-28 11:55 | 2026-09-28 13:54 | 中文平时作业 LaTeX 文档类。题目接口改写自 jez/latex-homework-class（MIT）；版式与校徽引自 jweihe/UCAS_Latex_Template（CC BY 4.0）。 |
+| [Ercizwbs/Physics-Experiment-Report-Template](https://github.com/Ercizwbs/Physics-Experiment-Report-Template) | 2026-09-24 11:15 | 2026-09-24 11:37 | — |
+| [changhaoxuan23/ucaspaper](https://github.com/changhaoxuan23/ucaspaper) | 2025-07-21 17:06 | 2026-09-17 23:34 | A re-implementation of LaTeX template for writing proposal, thesis and related materials in UCAS. |
 | [zhenyulee816/ucas-beamer](https://github.com/zhenyulee816/ucas-beamer) | 2026-09-15 22:02 | 2026-09-15 22:09 | A privacy-cleaned UCAS Beamer presentation template |
 | [leitang520/ucas-slide](https://github.com/leitang520/ucas-slide) | 2026-09-11 16:14 | 2026-09-12 12:01 | 中国科学院大学（UCAS）Typst 演示文稿模板，基于 https://github.com/touying-typ/touying 创建 |
 | [jiashun-wang/ucas-research-proposal](https://github.com/jiashun-wang/ucas-research-proposal) | 2026-06-03 01:07 | 2026-08-26 02:54 | unofficial UCAS Research proposal |
@@ -43,7 +50,6 @@
 | [VIP233333/UCAS-beamer](https://github.com/VIP233333/UCAS-beamer) | 2025-10-16 19:33 | 2026-01-10 20:48 | A Beamer Theme of UCAS for academic report, thesis and talk. |
 | [ShimonWang/UCAS-PPT](https://github.com/ShimonWang/UCAS-PPT) | 2025-02-17 15:17 | 2025-10-14 22:42 | 中国科学院大学（国科大，果壳）简约主题PPT模版；A simple theme PPT template for the University of Chinese Academy of Sciences UCAS, Guokr |
 | [J-Youth/Marp-ucas-simple](https://github.com/J-Youth/Marp-ucas-simple) | 2025-08-08 20:13 | 2025-08-08 20:45 | 一个简单的Marp for UCAS示例 |
-| [changhaoxuan23/ucaspaper](https://github.com/changhaoxuan23/ucaspaper) | 2025-07-21 17:06 | 2025-07-21 20:56 | A re-implementation of LaTeX template for writing proposal, thesis and related materials in UCAS. |
 | [fxf864/ucas-proposal-isrc](https://github.com/fxf864/ucas-proposal-isrc) | 2025-06-24 11:04 | 2025-06-24 11:06 | 中国科学院大学研究生学位论文中期报告LaTex模板；感谢 ucasproposal 提供的模板，本模板在其基础上进行了修改，使其尽量符合最新的中国科学院大学的中期报告要求。 |
 | [Kyushh0521/UCAS_PPT](https://github.com/Kyushh0521/UCAS_PPT) | 2025-05-23 22:33 | 2025-05-23 22:38 | 国科大PPT模板。包含：【时尚风】国科大夕阳.pptx、【时尚风】国科大夜景 16：9.pptx、【时尚风】国科大夜景 4：3.pptx、【时尚风】国科大金秋 16：9.pptx、【时尚风】国科大金秋 4：3.pptx 等内容 |
 | [LeoJhonSong/UCAS-Dissertation](https://github.com/LeoJhonSong/UCAS-Dissertation) | 2024-01-16 01:05 | 2025-04-01 19:05 | 国科大硕士/博士学位论文LeTeX模板, 以《中国科学院大学研究生学位论文撰写规范指导意见》(校发学位字[2022]40号, 附件1) 作为撰写要求 |
@@ -98,8 +104,9 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
-| [shenyanpai/awesome-summer-camp-2026](https://github.com/shenyanpai/awesome-summer-camp-2026) | 2026-04-25 12:50 | 2026-08-17 23:46 | 2026年度保研夏令营通知合集（完整版） |
-| [shenyanpai/awesome-pre-recommend-2026](https://github.com/shenyanpai/awesome-pre-recommend-2026) | 2026-08-01 11:17 | 2026-08-01 16:10 | 2026年度保研预推免通知合集（完整版） |
+| [shenyanpai/awesome-summer-camp-2026](https://github.com/shenyanpai/awesome-summer-camp-2026) | 2026-04-25 12:50 | 2026-09-23 09:37 | 2026年度保研夏令营通知合集（完整版） |
+| [shenyanpai/awesome-pre-recommend-2026](https://github.com/shenyanpai/awesome-pre-recommend-2026) | 2026-08-01 11:17 | 2026-09-23 09:36 | 2026年度保研预推免通知合集（完整版） |
+| [SEML04/Algebra_UCAS](https://github.com/SEML04/Algebra_UCAS) | 2026-09-04 12:20 | 2026-09-04 16:03 | 在博资考准备过程中总结的一些知识点, 供个人学习使用. |
 | [RookieJunChen/CSSummerCamp2021](https://github.com/RookieJunChen/CSSummerCamp2021) | 2021-03-23 19:27 | 2022-01-30 20:09 | 关于2021年CS保研夏令营通知公告的汇总。欢迎大家积极分享夏令营信息，资瓷一下互联网精神吼不吼啊？ |
 | [L1B0/RecommendedPostgraduate](https://github.com/L1B0/RecommendedPostgraduate) | 2019-06-21 19:28 | 2019-07-25 16:53 | To store some files that I prepared for recommended postgraduate. |
 
@@ -107,6 +114,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
+| [ucasqhq/ucasqhq.github.io](https://github.com/ucasqhq/ucasqhq.github.io) | 2022-02-23 10:15 | 2026-06-16 18:01 | — |
 | [helloganss/citaspace_book_chenchaomei](https://github.com/helloganss/citaspace_book_chenchaomei) | 2025-12-09 15:18 | 2025-12-09 15:32 | 上传了教材。在中国科学院大学雁栖湖校区图书馆有这本书，在三楼南区大概109或110书架 |
 | [Drur1Lane/LLM-Study-CASRIMAT](https://github.com/Drur1Lane/LLM-Study-CASRIMAT) | 2023-10-04 11:25 | 2024-06-27 14:38 | 中国科学院大学-经济与管理学院-大数据与金融风险研究团队，大模型学习资料整理。；2. LLaMA中文网站 |
 | [casia22/casia22.github.io](https://github.com/casia22/casia22.github.io) | 2022-09-23 22:50 | 2023-10-04 13:20 | 国科大ai院博客索引-2022；牢记索引 casia22.github.io |
@@ -117,6 +125,7 @@
 |---|---|---|---|
 | [Tenstu/UCAS-Thesis-AI-Delivery-Kit](https://github.com/Tenstu/UCAS-Thesis-AI-Delivery-Kit) | 2026-05-28 12:35 | 2026-06-01 12:11 | UCAS 学位论文 LaTeX -> Word/PDF 交付工具包 \| AI 辅助写作 Harness \| 格式检查 \| 隐私门禁 \| 结构化五步写作流程 |
 | [TashanGKD/TaShan-PaperChecker](https://github.com/TashanGKD/TaShan-PaperChecker) | 2026-01-15 08:09 | 2026-04-23 19:27 | 他山·论文引用合规检查 — 基于 GB/T 7714 规则引擎，支持 UCAS 学位论文规范。FastAPI + 他山设计系统前端。 |
+| [dooozo/ucasthesis_skill](https://github.com/dooozo/ucasthesis_skill) | 2026-04-13 16:04 | 2026-04-13 16:06 | — |
 | [qtgt/UCAS_2022_Format](https://github.com/qtgt/UCAS_2022_Format) | 2022-01-04 11:32 | 2022-01-04 11:48 | UCAS 2022 Format；适用于中国科学院大学 2022 毕业论文格式要求。 |
 
 ## 校园生活/公益项目
@@ -144,7 +153,8 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
-| [asimfish/goai_research](https://github.com/asimfish/goai_research) | 2026-08-27 03:13 | 2026-09-15 00:31 | Multi-agent literature survey pipeline: 5-source search, citation verification, figspec figures (SVG + native draw.io), idea generation with retrosynthesis adapter, adversarial review loop. MCP servers + skills for Codex / Claude Code / Cursor. |
+| [asimfish/goai_research](https://github.com/asimfish/goai_research) | 2026-08-27 03:13 | 2026-09-20 03:25 | Multi-agent literature survey pipeline: 5-source search, citation verification, figspec figures (SVG + native draw.io), idea generation with retrosynthesis adapter, adversarial review loop. MCP servers + skills for Codex / Claude Code / Cursor. |
+| [alpha-beta-wang/UCAS-SAS-miner-code](https://github.com/alpha-beta-wang/UCAS-SAS-miner-code) | 2026-07-08 18:25 | 2026-07-08 18:34 | SAS Team 2026 Robomaster Miner Electronic Control Code |
 | [yx-k123/UCAS-ysyx-study](https://github.com/yx-k123/UCAS-ysyx-study) | 2026-04-03 16:32 | 2026-07-05 23:43 | 这是"一生一芯"的工程项目. 通过运行；bash init.sh subproject-name |
 | [YiHang-Lu-UCAS/ddlx-track3-final](https://github.com/YiHang-Lu-UCAS/ddlx-track3-final) | 2026-06-13 19:55 | 2026-06-18 22:12 | Code and reproducibility package for DDL-X Track 3 IJCAI 2026. |
 | [wangerforcs/lehome-challenge-ucas](https://github.com/wangerforcs/lehome-challenge-ucas) | 2026-04-09 19:39 | 2026-05-04 22:14 | Froked from https://github.com/lehome-official/lehome-challenge；Competition Record https://github.com/wangerforcs/EILearn/blob/master/competition/lehome.md |
@@ -199,16 +209,17 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
+| [wzm170/kaoyan-planner](https://github.com/wzm170/kaoyan-planner) | 2026-07-07 00:35 | 2026-10-05 11:45 | 考研长程备考指挥中心。内置国科大上海有机所 2026 招生信息：101 政治、201 英语一、619 物理化学(甲)、820 有机化学。 |
+| [ucas-cskaoyan-web/hias-guide](https://github.com/ucas-cskaoyan-web/hias-guide) | 2026-08-12 19:32 | 2026-10-04 21:23 | 国科大杭州高等研究院报考指南；非官方公益报考指南，介绍 国科大杭州高等研究院（杭高院） 及其二级学院，汇总报考、复试、培养与上岸经验。内容依据官方公开信息与考生经验整理，仅供参考，请以官方发布为准。 |
+| [ucas-cskaoyan-web/iie-cskaoyan-cn](https://github.com/ucas-cskaoyan-web/iie-cskaoyan-cn) | 2026-08-16 16:57 | 2026-09-30 18:40 | 一个面向考研信息整理与经验分享的全栈开源项目。项目包含招生数据展示、Markdown 文章、投稿、图片上传、文章分类、密码保护、GitHub 登录评论与回复，以及后台管理界面。；这是一个可自行部署的模板，不隶属于任何招生单位。页面中的政策、招生计划和分数信息应以当年官方文件为准。 |
 | [jerry-pig/Jerry_Pig_GoGoGo](https://github.com/jerry-pig/Jerry_Pig_GoGoGo) | 2026-08-31 12:24 | 2026-09-19 17:54 | 我的考研库 |
 | [Doomhamme-thrall/control_papers](https://github.com/Doomhamme-thrall/control_papers) | 2026-09-07 23:07 | 2026-09-14 22:41 | 97所院校的控制考研真题题库 |
 | [EscoffierZhou/22408_2027](https://github.com/EscoffierZhou/22408_2027) | 2025-08-22 18:58 | 2026-09-14 20:32 | Preparing 2027 graduate entrance exam (UCAS🎯) |
-| [wzm170/kaoyan-planner](https://github.com/wzm170/kaoyan-planner) | 2026-07-07 00:35 | 2026-09-02 10:34 | 考研长程备考指挥中心。内置国科大上海有机所 2026 招生信息：101 政治、201 英语一、619 物理化学(甲)、820 有机化学。 |
 | [lixeon/iiecas-kaoyan-bo-docs](https://github.com/lixeon/iiecas-kaoyan-bo-docs) | 2020-07-26 11:50 | 2026-08-30 16:46 | National Postgraduate Entrance Exam Documents of Institute of Information Engineering, Chinese Academy of Sciences.  中国科学院信息工程研究所考研保研考博文档资料 |
 | [ucas-cskaoyan-web/cskaoyan-cn](https://github.com/ucas-cskaoyan-web/cskaoyan-cn) | 2026-08-16 15:10 | 2026-08-29 13:39 | 国科大计算机考研站点导航；一个可直接部署到 GitHub Pages 的静态站点，集中展示中国科学院大学及相关院所的计算机考研专题站。项目不需要安装依赖，也不需要构建步骤，浏览器会在运行时读取院校内容和卡片配置。 |
-| [ucas-cskaoyan-web/hias-guide](https://github.com/ucas-cskaoyan-web/hias-guide) | 2026-08-12 19:32 | 2026-08-29 01:00 | 国科大杭州高等研究院报考指南；非官方公益报考指南，介绍 国科大杭州高等研究院（杭高院） 及其二级学院，汇总报考、复试、培养与上岸经验。内容依据官方公开信息与考生经验整理，仅供参考，请以官方发布为准。 |
 | [ucas-cskaoyan-web/cigit-cskaoyan-cn](https://github.com/ucas-cskaoyan-web/cigit-cskaoyan-cn) | 2026-08-21 11:17 | 2026-08-21 14:56 | 中国科学院重庆绿色智能技术研究院智能技术方向独立报考指南站点，对应域名 cigit.cskaoyan.cn 。；页面是纯静态站点，不需要安装依赖或构建。在仓库根目录启动 HTTP 服务后访问首页即可。 |
-| [ucas-cskaoyan-web/iie-cskaoyan-cn](https://github.com/ucas-cskaoyan-web/iie-cskaoyan-cn) | 2026-08-16 16:57 | 2026-08-17 21:00 | 一个面向考研信息整理与经验分享的全栈开源项目。项目包含招生数据展示、Markdown 文章、投稿、图片上传、文章分类、密码保护、GitHub 登录评论与回复，以及后台管理界面。；这是一个可自行部署的模板，不隶属于任何招生单位。页面中的政策、招生计划和分数信息应以当年官方文件为准。 |
 | [Wzhongkai/cskaoyan-cn](https://github.com/Wzhongkai/cskaoyan-cn) | 2026-08-13 19:11 | 2026-08-16 15:29 | 国科大计算机考研站点导航；一个可直接部署到 GitHub Pages 的静态站点，集中展示中国科学院大学及相关院所的计算机考研专题站。项目不需要安装依赖，也不需要构建步骤，浏览器会在运行时读取院校内容和卡片配置。 |
+| [Yzinuo/ucas-bgi](https://github.com/Yzinuo/ucas-bgi) | 2026-08-13 18:01 | 2026-08-13 21:53 | — |
 | [LZS-VICTORY/kaoyan-econ](https://github.com/LZS-VICTORY/kaoyan-econ) | 2026-08-08 17:05 | 2026-08-08 18:00 | kaoyan econ learning platform |
 | [Elykia093/0801-2027](https://github.com/Elykia093/0801-2027) | 2026-07-14 13:44 | 2026-07-28 02:11 | 力学相关专业考研招生数据站；基于 VitePress 的静态数据站，用于查看 26 所 985 院校和中国科学院大学力学研究所的 0801 力学 学硕，以及经官网明确核验的力学相关专硕。除招生计划、复试人数和拟录取人数外，还提供逐院系的研究方向、初试科目、培养信息、复试细则、分数线、历年复录数据，以及 2026 年学校官网核验值和原文链接。 |
 | [mengdan-cs/cross-exam-408-notes](https://github.com/mengdan-cs/cross-exam-408-notes) | 2026-07-22 21:52 | 2026-07-22 21:52 | 民办本科跨考国科大0812,从2026年暑假开始的自学笔记。 |
@@ -231,6 +242,7 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
+| [BeiHai0/Surviving-UCAS-CMT](https://github.com/BeiHai0/Surviving-UCAS-CMT) | 2026-09-05 18:53 | 2026-09-22 20:20 | TBC |
 | [Illusionna/UCAS-Homework](https://github.com/Illusionna/UCAS-Homework) | 2025-11-05 18:58 | 2026-06-25 15:36 | 研究生一年级北京集中教学课程个人作业 |
 | [shotbetter420/UCAS_phy_ex_collection](https://github.com/shotbetter420/UCAS_phy_ex_collection) | 2026-03-17 13:20 | 2026-04-14 18:53 | all in one: UCAS物理实验报告大礼包 |
 | [Shu00111/UCAS-Notes](https://github.com/Shu00111/UCAS-Notes) | 2025-03-23 00:18 | 2026-03-30 16:03 | Note for the courses @UCAS |
@@ -283,8 +295,8 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
-| [lordqyxz/algorithm-star-sector](https://github.com/lordqyxz/algorithm-star-sector) | 2026-09-14 12:51 | 2026-09-14 17:23 | 算法星域 · 以真实天文航段为进度的算法学习游戏与 21 个沙盘推演（PixiJS + React） |
-| [Airgo0911/vla-paper-reading-notes](https://github.com/Airgo0911/vla-paper-reading-notes) | 2026-09-06 16:59 | 2026-09-06 16:59 | Structured notes and lightweight tools for RT-1, RT-2, OpenVLA, ACT, Diffusion Policy, pi0, and RTC. |
+| [lordqyxz/algorithm-star-sector](https://github.com/lordqyxz/algorithm-star-sector) | 2026-09-14 12:51 | 2026-09-22 15:36 | 算法星域 · 以真实天文航段为进度的算法学习游戏与 21 个沙盘推演（PixiJS + React） |
+| [Airgo0911/vla-paper-reading-notes](https://github.com/Airgo0911/vla-paper-reading-notes) | 2026-09-06 16:59 | 2026-09-20 15:13 | Structured notes and lightweight tools for RT-1, RT-2, OpenVLA, ACT, Diffusion Policy, pi0, and RTC. |
 | [melanthaaa/UCAS_2025-2026_CS](https://github.com/melanthaaa/UCAS_2025-2026_CS) | 2026-08-03 23:13 | 2026-08-03 23:21 | 25秋-26春 中国科学院大学计系部分课程 个人复习总结 |
 | [Oreki2eru/Cloud-Compute](https://github.com/Oreki2eru/Cloud-Compute) | 2026-06-10 17:14 | 2026-06-10 17:22 | 国科大云计算技术课程笔记，包含云计算全课件.zip、期末复习-云存储技术.md、期末复习-云操作系统.md、期末复习-容器技术.md、期末复习-虚拟化技术.md |
 | [zhen22180-collab/ysyx-learning-journal](https://github.com/zhen22180-collab/ysyx-learning-journal) | 2026-05-13 16:49 | 2026-05-14 21:28 | YSYX learning journal and engineering notes |
@@ -308,18 +320,25 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
-| [NOBEL-Pxx/gw-platform](https://github.com/NOBEL-Pxx/gw-platform) | 2026-09-05 19:44 | 2026-09-15 00:15 | Gravitational Wave EM Counterpart Data Platform (v4.62+R6.57). gw-frontend (React+TS), gw-backend (Java+Spring), gw-pipeline (Python+FastAPI). Monorepo with sub-repos. Docker Compose. Redis rate limit. |
-| [ucas-linux/OneWo-zepLinux](https://github.com/ucas-linux/OneWo-zepLinux) | 2026-05-06 14:25 | 2026-08-31 16:35 | OneWo-zepLinux is a Linux-style scheduling interface adaptation project for Zephyr, currently providing basic support for sched_* and pthread_*sched* interfaces, as well as capabilities for RR/FIFO policy management and time-slice scheduling verification. |
-| [OSCPU/NutShell](https://github.com/OSCPU/NutShell) | 2020-07-07 16:04 | 2026-08-18 13:03 | RISC-V SoC designed by students in UCAS |
+| [NOBEL-Pxx/gw-platform](https://github.com/NOBEL-Pxx/gw-platform) | 2026-09-05 19:44 | 2026-09-26 16:40 | Gravitational Wave EM Counterpart Data Platform (v4.62+R6.57). gw-frontend (React+TS), gw-backend (Java+Spring), gw-pipeline (Python+FastAPI). Monorepo with sub-repos. Docker Compose. Redis rate limit. |
+| [JGyoung-UCAS/Robustness-Emerges-Early](https://github.com/JGyoung-UCAS/Robustness-Emerges-Early) | 2026-09-24 11:50 | 2026-09-24 11:57 | — |
+| [OSCPU/NutShell](https://github.com/OSCPU/NutShell) | 2020-07-07 16:04 | 2026-09-22 13:52 | RISC-V SoC designed by students in UCAS |
+| [chzhang-ucas/huawei-code](https://github.com/chzhang-ucas/huawei-code) | 2026-08-12 14:21 | 2026-09-18 11:11 | Pixel Sharpness Regression；Small U-Net baseline that predicts an H x W score map in 0, 1 . Its two |
+| [Scout-UCAS/MPCoT](https://github.com/Scout-UCAS/MPCoT) | 2026-05-18 15:01 | 2026-09-15 11:24 | MPCoT is a research fork of OpenVLA-OFT that adds a latent；Multi-Path Chain-of-Thought action head for vision-language-action VLA policies. |
+| [ucas-linux/OneWo-zepLinux](https://github.com/ucas-linux/OneWo-zepLinux) | 2026-05-06 14:25 | 2026-09-11 13:57 | OneWo-zepLinux is a Linux-style scheduling interface adaptation project for Zephyr, currently providing basic support for sched_* and pthread_*sched* interfaces, as well as capabilities for RR/FIFO policy management and time-slice scheduling verification. |
+| [QinLi-UCAS/TriUAD-Project](https://github.com/QinLi-UCAS/TriUAD-Project) | 2025-10-04 10:55 | 2026-09-11 10:15 | Academic Project Page Template；> Update September 2025 : This template has been modernized with better design, SEO, and mobile support. For the original version, see the original-version branch. |
+| [ucas-biocomp/AFP-Predictor](https://github.com/ucas-biocomp/AFP-Predictor) | 2026-08-20 19:35 | 2026-08-31 00:03 | — |
 | [likaiucas/DragRoof](https://github.com/likaiucas/DragRoof) | 2026-08-17 12:46 | 2026-08-18 03:47 | A repo prepared for ObliCity. |
-| [chzhang-ucas/huawei-code](https://github.com/chzhang-ucas/huawei-code) | 2026-08-12 14:21 | 2026-08-14 11:39 | Pixel Sharpness Regression；Small U-Net baseline that predicts an H x W score map in 0, 1 . Its two |
 | [zhanglinucas/UCAS](https://github.com/zhanglinucas/UCAS) | 2026-08-10 11:26 | 2026-08-10 11:54 | slurry application in three stages |
 | [LingfeiGe-UCAS/ETAS-network](https://github.com/LingfeiGe-UCAS/ETAS-network) | 2024-12-09 10:46 | 2026-08-09 19:17 | Fault-associated ETAS networks；This repository provides a compact, reproducible implementation of the |
 | [likaiucas/DragOSM](https://github.com/likaiucas/DragOSM) | 2025-02-24 16:36 | 2026-08-06 14:25 | Underreview paper: DragOSM |
+| [JGyoung-UCAS/suppress_and_diversify](https://github.com/JGyoung-UCAS/suppress_and_diversify) | 2026-06-30 18:21 | 2026-08-05 11:01 | — |
 | [ucas-zgl/BAW-PINNs](https://github.com/ucas-zgl/BAW-PINNs) | 2026-08-04 20:32 | 2026-08-04 20:35 | a framework integrating Bayesian inference, physics‑informed neural networks, and adaptive dynamic loss weighting |
 | [ShenHuang-UCAS/SS-MAWN](https://github.com/ShenHuang-UCAS/SS-MAWN) | 2026-08-02 13:32 | 2026-08-02 13:52 | SS-MAWN: Physics-Aware Spectral-Spatial-Frequency Learning for CASSI Reconstruction；Official PyTorch implementation of "Physics-Aware Spectral-Spatial-Frequency Learning for CASSI Reconstruction" . |
 | [hujinghaoabcd/WRFDoc](https://github.com/hujinghaoabcd/WRFDoc) | 2024-11-02 03:13 | 2026-08-01 07:50 | WRF-ARW 中文文档；> 本文档基于 WRF-ARW 官网的英文资料翻译整合而成，旨在为大家提供简明易懂的中文使用指南和技术支持。由于个人学识有限，难免会有不足之处，欢迎大家批评指正，共同完善！ |
 | [songjy-ucas/LLM-Testagent](https://github.com/songjy-ucas/LLM-Testagent) | 2026-07-27 11:49 | 2026-07-29 14:05 | Using agents to complete end-to-end to operator-level performance testing on different LLM models |
+| [Jiafan-ucas/ViSR-KGC](https://github.com/Jiafan-ucas/ViSR-KGC) | 2026-04-03 14:32 | 2026-07-20 17:11 | — |
+| [ucas-biocomp/FASN-pIC50-predict-best-model](https://github.com/ucas-biocomp/FASN-pIC50-predict-best-model) | 2026-07-10 22:54 | 2026-07-10 23:11 | — |
 | [ucas-dlg/UniPoly](https://github.com/ucas-dlg/UniPoly) | 2026-03-16 00:21 | 2026-07-07 17:43 | UniPoly: A Unified Instance-Level Framework for Polygon and Polyline Extraction from Remote Sensing Images |
 | [Scout-UCAS/DynaFlow](https://github.com/Scout-UCAS/DynaFlow) | 2026-07-01 22:07 | 2026-07-01 22:18 | DynaFlow is a research prototype for dynamic conditional reward alignment in；flow-matching text-to-image models. It extends the SD3 Flow-GRPO training path |
 | [D-Hank/pgemm-core](https://github.com/D-Hank/pgemm-core) | 2026-06-25 21:36 | 2026-06-25 21:42 | Reinforcement-learning-based scheduling for parallel matrix multiplication via the multi-color pebble game (UCAS master thesis, 2026). |
@@ -327,23 +346,28 @@
 | [Scout-UCAS/DoWorld](https://github.com/Scout-UCAS/DoWorld) | 2026-06-20 18:30 | 2026-06-20 20:27 | Counterfactual world models for intervention-aware planning.；Do-World learns an object-level latent structural world model and uses it for robust planning under counterfactual |
 | [Scout-UCAS/FoundationModelPipeline](https://github.com/Scout-UCAS/FoundationModelPipeline) | 2026-06-13 09:49 | 2026-06-18 15:47 | Foundation Model Ops；Primary language: English. For the Chinese version, see README.zh-CN.md. |
 | [ucas-dx/FuzzyMOE](https://github.com/ucas-dx/FuzzyMOE) | 2026-06-05 18:01 | 2026-06-13 12:08 | FuzzyMOE for organoid |
-| [Scout-UCAS/MPCoT](https://github.com/Scout-UCAS/MPCoT) | 2026-05-18 15:01 | 2026-05-29 18:45 | MPCoT is a research fork of OpenVLA-OFT that adds a latent；Multi-Path Chain-of-Thought action head for vision-language-action VLA policies. |
+| [hed-ucas/Layer-wise-Learning-Rate](https://github.com/hed-ucas/Layer-wise-Learning-Rate) | 2026-03-05 16:39 | 2026-05-27 20:05 | — |
 | [zosozepzep/UCAS_LLP](https://github.com/zosozepzep/UCAS_LLP) | 2026-04-10 15:32 | 2026-05-27 00:05 | UCAS LLP - 小语言模型平台：中国科学院大学（UCAS）小语言模型（Small LLM）研究项目 - 从零构建可运行的文本生成与评估平台 |
 | [ucas-elysia/Thinking-with-Drafting](https://github.com/ucas-elysia/Thinking-with-Drafting) | 2026-02-13 23:26 | 2026-05-25 14:52 | ucas-elysia的论文项目页（Thinking with Drafting）静态站 |
 | [YancyReal/ucas-master](https://github.com/YancyReal/ucas-master) | 2026-03-17 22:46 | 2026-05-24 09:45 | ucasthesis基础上写个人论文的工作区 |
 | [ucas-dx/DFGORG](https://github.com/ucas-dx/DFGORG) | 2026-05-15 03:48 | 2026-05-15 03:49 | Method: dualtau cstm dfg；This directory is a standalone trainable package. It contains a complete local dfg/ package, the DFGORG model YAML, a training entry script, and smoke tests. It does not depend on the parent repository path. |
+| [ucas-biocomp/SSPSPredictor](https://github.com/ucas-biocomp/SSPSPredictor) | 2026-02-03 21:28 | 2026-05-12 12:26 | code for a structure and sequence-based PSPs predictor |
 | [ucas-dx/OrgLine](https://github.com/ucas-dx/OrgLine) | 2025-07-30 23:47 | 2026-05-04 02:32 | OrgLine: a versatile pipeline for organoid morphometry using detector guided prompts；Xun Deng¹'², Xinyu Hao³, Thomas Herget⁴, Mei Gao⁵, Mathias Winkel⁶, Feng Tan⁶, Lun Hu¹'², and Pengwei Hu¹'² |
 | [liujiaqi-ucas/scaleup-network-sim](https://github.com/liujiaqi-ucas/scaleup-network-sim) | 2026-01-29 13:01 | 2026-04-28 18:57 | NS-3 Simulator for RDMA Network Load Balancing；This is a Github repository for the SIGCOMM'23 paper "Network Load Balancing with In-network Reordering Support for RDMA". |
 | [zhLi-ucas/GoldenEar-Analysis](https://github.com/zhLi-ucas/GoldenEar-Analysis) | 2026-04-09 11:24 | 2026-04-17 18:30 | This repository contains a collection of analysis scripts for behavioral and questionnaire data, used to generate charts PDF/PNG/HTML and supplementary tables LaTeX for research/reports.；The Unity program can be downloaded from google-drive. Both the PC source |
+| [UCAS-IAMT/Nimte_PM_Model_Reduction](https://github.com/UCAS-IAMT/Nimte_PM_Model_Reduction) | 2026-04-08 22:16 | 2026-04-15 14:21 | Supplementary  materials that may be required |
 | [shy-UCAS/MilTaskGraph-Benchmark](https://github.com/shy-UCAS/MilTaskGraph-Benchmark) | 2026-04-09 18:57 | 2026-04-13 10:58 | MilTaskGraph 标注工作流说明 |
 | [zosozepzep/UCAS_Project](https://github.com/zosozepzep/UCAS_Project) | 2026-04-11 12:01 | 2026-04-11 12:02 | UCAS LLP - 小语言模型平台：中国科学院大学（UCAS）小语言模型（Small LLM）研究项目 - 从零构建可运行的文本生成与评估平台 |
+| [UCAS-IAMT/Soft-kill_BESO_VolMin](https://github.com/UCAS-IAMT/Soft-kill_BESO_VolMin) | 2026-04-09 23:37 | 2026-04-09 23:45 | — |
 | [UCAS-Liuchunbo/RTKLIB-B2b](https://github.com/UCAS-Liuchunbo/RTKLIB-B2b) | 2025-04-08 17:27 | 2026-04-01 14:40 | An open-source software toolkit for decoding and positioning using BeiDou-3 (BDS-3) PPP-B2b service signals, developed based on RTKLIB. Built with C/C++ and CMake for high efficiency and cross-platform compatibility. |
+| [UCAS-IAMT/Paper_NF-MRMR](https://github.com/UCAS-IAMT/Paper_NF-MRMR) | 2026-01-08 23:43 | 2026-04-01 10:57 | — |
+| [UCAS-IAMT/Hard-kill_BESO_VolMin](https://github.com/UCAS-IAMT/Hard-kill_BESO_VolMin) | 2026-03-27 10:10 | 2026-03-27 10:21 | — |
 | [Jayden-Li-UCAS/HyFuSCD](https://github.com/Jayden-Li-UCAS/HyFuSCD) | 2025-12-23 16:42 | 2026-03-13 23:24 | This is the code and processed datasets for "HyFuSCD: A Multi-Dimensional Feature Fusion Network with Hybrid Architecture for Remote Sensing Semantic Change Detection". The associated paper is currently under review, and the full content will be made publicly |
 | [UCAS-ZTC/PGDSA-GW-Detection](https://github.com/UCAS-ZTC/PGDSA-GW-Detection) | 2026-02-08 02:42 | 2026-02-08 12:44 | PGDSA: Physics-Guided Dynamic Sparse Attention Network for Gravitational Wave Detection；Physics-Guided Dynamic Sparse Attention Network for Gravitational Wave Detection Across Ground and Space-Based Observatories |
+| [UCAS-IAMT/-Opt_Vol_Min](https://github.com/UCAS-IAMT/-Opt_Vol_Min) | 2026-02-03 18:46 | 2026-02-03 18:47 | MATLAB implementation of density-based topology optimization with target compliance ratio constraint for structural volume minimization. Implements density-based method with compliance ratio control for lightweight structural design. |
 | [UCAS-JC/GRASP](https://github.com/UCAS-JC/GRASP) | 2026-01-20 16:05 | 2026-01-20 16:52 | - Python 3.8+；- PyTorch CUDA-enabled recommended |
 | [hed-ucas/alphadecay_nips25.github.io](https://github.com/hed-ucas/alphadecay_nips25.github.io) | 2025-11-04 15:22 | 2025-11-11 15:53 | Academic Project Page Template；> Update September 2025 : This template has been modernized with better design, SEO, and mobile support. For the original version, see the original-version branch. |
 | [ucas-hao/qwen_audio_for_add](https://github.com/ucas-hao/qwen_audio_for_add) | 2025-05-21 10:18 | 2025-10-30 19:36 | [ACMMM2025] Official released code for ALLM4ADD |
-| [QinLi-UCAS/TriUAD-Project](https://github.com/QinLi-UCAS/TriUAD-Project) | 2025-10-04 10:55 | 2025-10-05 13:28 | Academic Project Page Template；> Update September 2025 : This template has been modernized with better design, SEO, and mobile support. For the original version, see the original-version branch. |
 | [likaiucas/PolyFootNet](https://github.com/likaiucas/PolyFootNet) | 2024-10-25 21:48 | 2025-09-05 13:41 | TGRS paper PolyFootNet. |
 | [Li-ucas-casisd/circuit-ERGM](https://github.com/Li-ucas-casisd/circuit-ERGM) | 2025-06-16 22:38 | 2025-07-31 10:59 | This R script conducts a comprehensive analysis of networks in China’s integrated circuit industry using Exponential Random Graph Models (ERGM). The analysis focuses on understanding how geographic, spatial, and organizational proximity influence network tie formation across three distinct time periods: 2011-2014, 2015-2017, and 2018-2020. |
 | [hed-ucas/AlphaDecay](https://github.com/hed-ucas/AlphaDecay) | 2025-06-17 14:51 | 2025-06-23 00:09 | AlphaDecay: Module-wise Weight Decay for Heavy-Tailed Balancing in LLMs；This repo contains the pre-release version of AlphaDecay. |
@@ -403,8 +427,8 @@
 
 | 仓库 | 发布时间 | 最后更新 | 仓库描述 |
 |---|---|---|---|
+| [clcxy992/how-to-survive-in-UCAS](https://github.com/clcxy992/how-to-survive-in-UCAS) | 2026-08-17 10:09 | 2026-09-21 22:12 | 国科大生存指南（个人版）；此仓库主人为中国科学院大学2024级生物科学专业本科生层析液，主要作为个人学习途中的记录，或许也可作为他人的参考。文字如非额外声明均为本人原创，使用codex对格式和措辞进行微调。 |
 | [zhangshixuan323-afk/SurviveUCAS](https://github.com/zhangshixuan323-afk/SurviveUCAS) | 2026-08-12 16:47 | 2026-08-24 11:05 | 序：虽千万人，吾兴高采烈往矣。；亲爱的读者，你好。我们是一群来自国科大的本科生。如果你也是中国科学院大学的一员，我们同你一样爱着这个校园，正因如此，我们无意伤害母校的声誉，更不是要声讨或者表示愤怒，我们纯粹的幻想着，能用自己的笔，给学生们写下一些路。我想，这是真正的回馈母校的方式。虽千万人，吾兴高采烈往矣。 |
-| [clcxy992/how-to-survive-in-UCAS](https://github.com/clcxy992/how-to-survive-in-UCAS) | 2026-08-17 10:09 | 2026-08-23 13:31 | 国科大生存指南（个人版）；此仓库主人为中国科学院大学2024级生物科学专业本科生层析液，主要作为个人学习途中的记录，或许也可作为他人的参考。文字如非额外声明均为本人原创，使用codex对格式和措辞进行微调。 |
 | [usercjh123/UCAS-Mathematics-Physics](https://github.com/usercjh123/UCAS-Mathematics-Physics) | 2025-07-29 17:45 | 2025-07-29 17:50 | 给果壳宝宝的数理基础课程学习经验指北；> 本人是国科大2022级本科生，因为各种原因，一直希望能够写一个学习数理基础课程的经验，这是目前的成果（纯粹用爱发电），还有少部分细节没有完成，但我已经有些“江郎才尽”了，对着各种书的习题例题也找不出一两个合适的例子，就先算了吧。希望目前完成的部分能够对同学们有帮助。关于标题，为什么是“指北”而不是“指南”，我个人认为“指北”相较于“指南”是一个更加不正式的表述，而这样一个普通学生用爱发电写出来的东西（而不是官方征集撰写的）显然很不正式，所以使用了这一词。这也意味着，我所写下 |
 | [AntiQuality/UCAS-Fangxue](https://github.com/AntiQuality/UCAS-Fangxue) | 2024-04-10 15:58 | 2025-05-30 00:16 | 从零开始的走出国门去访学全流程指北 A guide to the whole process of going abroad to visit schools from scratch |
 | [shadowcat233/UCAS-CS-EXPERIENCE](https://github.com/shadowcat233/UCAS-CS-EXPERIENCE) | 2024-01-08 17:29 | 2024-07-31 13:06 | 本人是21级国科大计算机系本科生。；本仓库用来记录我学过的课程，为后来者提供信息。 |
